@@ -1,11 +1,20 @@
 [
   {
+    "id": "8d3aedb1556b68a4151ccd477c1841d5",
+    "categorie": "Beursnieuws",
+    "titel": "Wolters Kluwer onderzoekt mogelijke hack",
+    "link": "https://www.beurs.nl/Nieuws/886785/Wolters-Kluwer-onderzoekt-mogelijke-hack.aspx",
+    "intro": "Wolters Kluwer is mogelijk het slachtoffer geworden van een hack.",
+    "published_at": "2026-11-29 22:05",
+    "scraped_at": "2026-11-30T01:09:27.922762"
+  },
+  {
     "id": "b4e5c8a005d54cd4c352304b9fa32094",
     "categorie": "Beursnieuws",
     "titel": "Komende beursweek aandacht voor PMI en banenrapporten",
     "link": "https://www.beurs.nl/Nieuws/886783/Komende-beursweek-aandacht-voor-PMI-en-banenrapporten.aspx",
     "intro": "Komende week markeert het begin van de laatste beursmaand van het jaar en beleggers zullen benieuwd zijn of het in december nog tot een eindejaarsrally komt.",
     "published_at": "2026-11-29 13:11",
-    "scraped_at": "2026-11-29T18:54:14.884767"
+    "scraped_at": "2026-11-30T01:09:27.922762"
   }
 ]
