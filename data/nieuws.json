@@ -1,92 +1,92 @@
 [
   {
-    "id": "9925f31480370c24330c80b42115cdcd",
+    "id": "4e5adc56f3d1a87440d0ae31cd9d6a0c",
     "categorie": "Beursnieuws",
-    "titel": "AEX op Wall Street",
-    "link": "https://www.beurs.nl/Nieuws/886920/AEX-op-Wall-Street.aspx",
-    "intro": "Op Wall Street zijn maandag vijf van de acht AEX-bedrijven hoger gesloten ten opzichte van het slot in Amsterdam.",
-    "published_at": "2026-11-30 22:37",
-    "scraped_at": "2026-11-30T23:28:56.140449"
+    "titel": "Wall Street op weg naar hogere maandstart",
+    "link": "https://www.beurs.nl/Nieuws/887002/Wall-Street-op-weg-naar-hogere-maandstart.aspx",
+    "intro": "Wall Street lijkt de maand december hoger te beginnen. Het herstel van technologieaandelen verloopt na twee dagen van sterke koerswinsten wel in een trager tempo, omdat hogere olieprijzen en obligatierentes de risicobereidheid lijken te temperen.",
+    "published_at": "2026-12-01 12:55",
+    "scraped_at": "2026-12-01T12:19:23.048157"
   },
   {
-    "id": "903825222247033b23417d157ad52fbe",
+    "id": "59b9615256d26e1bed1349916bd874ea",
     "categorie": "Beursnieuws",
-    "titel": "Pharming meldt positieve studieresultaten leniolisib",
-    "link": "https://www.beurs.nl/Nieuws/886919/Pharming-meldt-positieve-studieresultaten-leniolisib.aspx",
-    "intro": "Pharming heeft positieve eerste resultaten gemeld van een fase II-studie met het middel leniolisib bij patiënten met de immuunziekte CVID, bij wie het afweersysteem ontregeld is. Dit maakte het biotechnologiebedrijf maandagavond bekend.",
-    "published_at": "2026-11-30 22:27",
-    "scraped_at": "2026-11-30T23:28:56.140449"
+    "titel": "Europese beurzen hoger rond lunchtijd",
+    "link": "https://www.beurs.nl/Nieuws/887001/Europese-beurzen-hoger-rond-lunchtijd.aspx",
+    "intro": "De Europese beurzen noteerden dinsdag rond het middaguur hoger, na een reeks inkoopmanagersindices en inflatiecijfers uit de eurozone.",
+    "published_at": "2026-12-01 12:21",
+    "scraped_at": "2026-12-01T12:19:23.048157"
   },
   {
-    "id": "5a40f2d495c18686795b21b0dfe4d8a2",
+    "id": "450d07b824d86897007b7f080fe5e63d",
     "categorie": "Beursnieuws",
-    "titel": "Wall Street sluit hoger door techherstel maar boekt maandverlies",
-    "link": "https://www.beurs.nl/Nieuws/886918/Wall-Street-sluit-hoger-door-techherstel-maar-boekt-maandverlies.aspx",
-    "intro": "De Amerikaanse beurzen zijn maandag, de laatste handelsdag van november, hoger gesloten, mede dankzij het aanhoudende herstel van een aantal grote technologiefondsen. Over de hele maand verloren de drie belangrijkste indices echter terrein.",
-    "published_at": "2026-11-30 22:23",
-    "scraped_at": "2026-11-30T23:28:56.140449"
+    "titel": "Media: Trump denkt serieus aan belang in Nvidia",
+    "link": "https://www.beurs.nl/Nieuws/887000/Media-Trump-denkt-serieus-aan-belang-in-Nvidia.aspx",
+    "intro": "De Amerikaanse president Donald Trump denkt serieus na over een belang van de Amerikaanse overheid in Nvidia. Dit meldde Semafor dinsdag op basis van verschillende hoge functionarissen en adviseurs van het Witte Huis.",
+    "published_at": "2026-12-01 11:54",
+    "scraped_at": "2026-12-01T12:19:23.048157"
   },
   {
-    "id": "c9ac6c7a5f1fece2668063f649dcc7d5",
+    "id": "240e61950f8de643fcb4783392123f4c",
     "categorie": "Beursnieuws",
-    "titel": "Eerste maanddaling olieprijzen sinds juni",
-    "link": "https://www.beurs.nl/Nieuws/886917/Eerste-maanddaling-olieprijzen-sinds-juni.aspx",
-    "intro": "De olieprijzen zijn in november scherp gedaald door een herstel van de export uit het Midden-Oosten. Dat gebeurde hoewel de aanvallen op tankers in de strategisch uiterst belangrijke Straat van Hormuz en de treffers op energie-installaties en havens in Saoedi-Arabië aanhielden.",
-    "published_at": "2026-11-30 21:14",
-    "scraped_at": "2026-11-30T23:28:56.140449"
+    "titel": "NIO levert meer voertuigen af",
+    "link": "https://www.beurs.nl/Nieuws/886999/NIO-levert-meer-voertuigen-af.aspx",
+    "intro": "NIO heeft in het derde kwartaal meer voertuigen afgeleverd, terwijl de omzet en marge op jaarbasis verbeterden en het verlies flink afnam. Dit meldde de Chinese fabrikant van elektrische voertuigen dinsdag.",
+    "published_at": "2026-12-01 11:37",
+    "scraped_at": "2026-12-01T12:19:23.048157"
   },
   {
-    "id": "abb49b1909de3ee84830b1f3de40a1bd",
-    "categorie": "Beursnieuws",
-    "titel": "Wall Street hoger op slotdag november",
-    "link": "https://www.beurs.nl/Nieuws/886915/Wall-Street-hoger-op-slotdag-november.aspx",
-    "intro": "De Amerikaanse beurzen noteerden maandag, de laatste handelsdag van de maand, hoger, mede dankzij het aanhoudende herstel van een aantal grote technologiefondsen.",
-    "published_at": "2026-11-30 20:21",
-    "scraped_at": "2026-11-30T23:28:56.140449"
+    "id": "a85c5b09621a3e01274a421d2c191c41",
+    "categorie": "IEX Nieuws",
+    "titel": "ASML-dip blijft niet onopgemerkt en wordt zelfs massaal gekocht",
+    "link": "https://www.iex.nl/artikel/886983/ASML-dip-blijft-niet-onopgemerkt-en-wordt-zelfs-massaal-gekocht.aspx",
+    "intro": "Ondanks de stevige koersverliezen bij de chipbedrijven in november houden particuliere beleggers vast aan hun favorieten.",
+    "published_at": "2026-12-01 11:25",
+    "scraped_at": "2026-12-01T12:19:23.048157"
   },
   {
-    "id": "2250f288722ae40ab73ccd2bd0e7914c",
+    "id": "db6ae096f1d698d4b6d4064299861fde",
     "categorie": "Beursnieuws",
-    "titel": "Damien Bertrand wordt CEO Louis Vuitton",
-    "link": "https://www.beurs.nl/Nieuws/886914/Damien-Bertrand-wordt-CEO-Louis-Vuitton.aspx",
-    "intro": "LVMH heeft Damien Bertrand benoemd tot CEO van Louis Vuitton, met ingang van 1 januari 2027. Dit maakte het luxeconcern maandag bekend.",
-    "published_at": "2026-11-30 19:40",
-    "scraped_at": "2026-11-30T23:28:56.140449"
+    "titel": "ASR uitblinker op groen Damrak",
+    "link": "https://www.beurs.nl/Nieuws/886997/ASR-uitblinker-op-groen-Damrak.aspx",
+    "intro": "De Amsterdamse beurs noteerde dinsdag rond elf uur in het groen, met ASR als uitblinker.",
+    "published_at": "2026-12-01 11:16",
+    "scraped_at": "2026-12-01T12:19:23.048157"
   },
   {
-    "id": "7f8da3622426649662784de9ed227c51",
+    "id": "2bb45f9aae961bc5b10fd8efd751a9b3",
     "categorie": "Beursnieuws",
-    "titel": "Europese beurzen sluiten turbulente maand verdeeld af",
-    "link": "https://www.beurs.nl/Nieuws/886910/Europese-beurzen-sluiten-turbulente-maand-verdeeld-af.aspx",
-    "intro": "De Europese beurzen hebben de grillige maand november maandag verdeeld afgesloten. Vooral de beurzen met veel technologiefondsen hadden het in november lastig.",
-    "published_at": "2026-11-30 19:06",
-    "scraped_at": "2026-11-30T23:28:56.140449"
+    "titel": "Inflatie eurozone koelt af",
+    "link": "https://www.beurs.nl/Nieuws/886996/Inflatie-eurozone-koelt-af.aspx",
+    "intro": "De inflatie in de eurozone is in november gedaald. Dit bleek dinsdag uit voorlopige cijfers van statistiekbureau Eurostat.",
+    "published_at": "2026-12-01 11:07",
+    "scraped_at": "2026-12-01T12:19:23.048157"
   },
   {
-    "id": "450355f7f1917ccdf50399cc79d74ebe",
+    "id": "c969e30b716bd22dba29e5ee185515b4",
     "categorie": "Beursnieuws",
-    "titel": "Beursupdate: AEX eindigt de maand november onder 1.100 punten",
-    "link": "https://www.beurs.nl/Nieuws/886902/Beursupdate-AEX-eindigt-de-maand-november-onder-1100-punten.aspx",
-    "intro": "De Amsterdamse beurs is maandag net onder 1.100 punten gesloten. Chipfondsen stuwden de AEX omhoog, na een herstel van de technologiesector op Wall Street vrijdag en in Azië maandagochtend.",
-    "published_at": "2026-11-30 18:03",
-    "scraped_at": "2026-11-30T23:28:56.140449"
+    "titel": "Britse industrie blijft groeien",
+    "link": "https://www.beurs.nl/Nieuws/886994/Britse-industrie-blijft-groeien.aspx",
+    "intro": "De industrie in het Verenigd Koninkrijk is in november iets harder gegroeid. Dit bleek dinsdag uit de inkoopmanagersindex van SP Global.",
+    "published_at": "2026-12-01 10:36",
+    "scraped_at": "2026-12-01T12:19:23.048157"
   },
   {
-    "id": "8ecb6ce545fb8842352fcc1528232229",
+    "id": "9ab1140e546e0c3a3759115994aa3078",
     "categorie": "Beursnieuws",
-    "titel": "Beursupdate: AEX eindigt de maand november onder 1.100 punten",
-    "link": "https://www.beurs.nl/Nieuws/886903/Beursupdate-AEX-eindigt-de-maand-november-onder-1100-punten.aspx",
-    "intro": "De Amsterdamse beurs is maandag net onder 1.100 punten gesloten. Chipfondsen stuwden de AEX omhoog, na een herstel van de technologiesector op Wall Street vrijdag en in Azië maandagochtend.",
-    "published_at": "2026-11-30 18:03",
-    "scraped_at": "2026-11-30T23:28:56.140449"
+    "titel": "Italiaanse economie groeit minder hard",
+    "link": "https://www.beurs.nl/Nieuws/886993/Italiaanse-economie-groeit-minder-hard.aspx",
+    "intro": "De economische groei in Italië is in het derde kwartaal van 2026 fractioneel lager uitgevallen. Dit bleek dinsdagochtend uit de cijfers van statistiekbureau Istat.",
+    "published_at": "2026-12-01 10:28",
+    "scraped_at": "2026-12-01T12:19:23.048157"
   },
   {
-    "id": "97edc5561117d408d34022dfdbe7e9e5",
+    "id": "5625692b0871c2dc3becc7d305af2e36",
     "categorie": "Beursnieuws",
-    "titel": "Philips presenteert verbeterde MRI-scanner",
-    "link": "https://www.beurs.nl/Nieuws/886893/Philips-presenteert-verbeterde-MRI-scanner.aspx",
-    "intro": "Philips heeft een verbeterd type van zijn MRI-scanner geïntroduceerd die geen helium en minder stroom verbruikt. Dit maakte het medisch technologiebedrijf maandag bekend tijdens een radiologiecongres in Chicago.",
-    "published_at": "2026-11-30 16:45",
-    "scraped_at": "2026-11-30T23:28:56.140449"
+    "titel": "Industrie in de eurozone groeit harder",
+    "link": "https://www.beurs.nl/Nieuws/886992/Industrie-in-de-eurozone-groeit-harder.aspx",
+    "intro": "De industrie in de eurozone is in november in een hoger tempo gegroeid dan in oktober. Dit bleek dinsdag uit cijfers van SP Global.",
+    "published_at": "2026-12-01 10:15",
+    "scraped_at": "2026-12-01T12:19:23.048157"
   }
 ]
