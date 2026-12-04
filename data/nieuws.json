@@ -1,12 +1,84 @@
 [
   {
+    "id": "48823269950b894ee352350f8c4b1612",
+    "categorie": "Beursnieuws",
+    "titel": "Nvidia stelt kwartaalverslag uit vanwege wezenlijke tekortkomingen interne controles",
+    "link": "https://www.beurs.nl/Nieuws/887617/Nvidia-stelt-kwartaalverslag-uit-vanwege-wezenlijke-tekortkomingen-interne-controles.aspx",
+    "intro": "Nvidia heeft vrijdagavond laat bevestigd dat het de indiening van zijn 10-Q rapport zal uitstellen, met de mededeling dat het halen van de deadline \"onredelijke inspanningen of kosten\" zou vergen.",
+    "published_at": "2026-12-04 23:22",
+    "scraped_at": "2026-12-04T23:58:45.747972"
+  },
+  {
+    "id": "d7306355290af6a732f9ccb3c735284c",
+    "categorie": "Beursnieuws",
+    "titel": "Beursupdate: AEX op Wall Street",
+    "link": "https://www.beurs.nl/Nieuws/887611/Beursupdate-AEX-op-Wall-Street.aspx",
+    "intro": "Op Wall Street zijn vrijdag vier van de acht AEX-bedrijven lager gesloten ten opzichte van het slot in Amsterdam en vier hoger, waaronder Shell en Unilever, waardoor de index hoger uitkwam dan het daadwerkelijke slot op het Damrak.",
+    "published_at": "2026-12-04 22:25",
+    "scraped_at": "2026-12-04T23:58:45.747972"
+  },
+  {
+    "id": "ccad7aa7049b91af4c3b368371ac9153",
+    "categorie": "Beursnieuws",
+    "titel": "Wall Street ziet weekwinst verdampen na koersval Nvidia",
+    "link": "https://www.beurs.nl/Nieuws/887610/Wall-Street-ziet-weekwinst-verdampen-na-koersval-Nvidia.aspx",
+    "intro": "De Amerikaanse beurzen zijn vrijdag flink lager geëindigd, terwijl Nvidia hard daalde in reactie op een bericht dat de chipreus de deadline zal missen om zijn kwartaalrapportage in te dienen bij beurswaakhond SEC.",
+    "published_at": "2026-12-04 22:16",
+    "scraped_at": "2026-12-04T23:58:45.747972"
+  },
+  {
+    "id": "930c237f6a4ded29bde4c009aba66533",
+    "categorie": "Beursnieuws",
+    "titel": "Olieprijzen blijven onder druk staan",
+    "link": "https://www.beurs.nl/Nieuws/887607/Olieprijzen-blijven-onder-druk-staan.aspx",
+    "intro": "De olieprijzen zijn vrijdag verder gedaald, nu het olieaanbod verder toeneemt. Intussen blijven de geopolitieke spanningen ook aanwezig.",
+    "published_at": "2026-12-04 21:12",
+    "scraped_at": "2026-12-04T23:58:45.747972"
+  },
+  {
+    "id": "53a0e86b4534aade18fce2a544cfb6a3",
+    "categorie": "Beursnieuws",
+    "titel": "Koersval Nvidia op roodgekleurd Wall Street",
+    "link": "https://www.beurs.nl/Nieuws/887604/Koersval-Nvidia-op-roodgekleurd-Wall-Street.aspx",
+    "intro": "De Amerikaanse beurzen noteerden vrijdag flink lager, terwijl Nvidia hard daalde in reactie op een bericht dat het zijn kwartaalrapportage uitgesteld zal indienen bij beurswaakhond SEC.",
+    "published_at": "2026-12-04 19:38",
+    "scraped_at": "2026-12-04T23:58:45.747972"
+  },
+  {
+    "id": "12da4160c6d958c75abe883ca5ccc28e",
+    "categorie": "Beursnieuws",
+    "titel": "Lagarde nieuwe voorzitter WEF",
+    "link": "https://www.beurs.nl/Nieuws/887603/Lagarde-nieuwe-voorzitter-WEF.aspx",
+    "intro": "De raad van bestuur van het World Economic Forum heeft vrijdag unaniem besloten om Christine Lagarde, de huidige president van de Europese Centrale Bank, de functie van voorzitter aan te bieden. Dit meldde het WEF vanavond.",
+    "published_at": "2026-12-04 19:25",
+    "scraped_at": "2026-12-04T23:58:45.747972"
+  },
+  {
+    "id": "d2b94a0d3c73682f56c3cb63363bc3e8",
+    "categorie": "Beursnieuws",
+    "titel": "Europese beurzen terughoudend het weekend in",
+    "link": "https://www.beurs.nl/Nieuws/887597/Europese-beurzen-terughoudend-het-weekend-in.aspx",
+    "intro": "De Europese beurzen zijn vrijdag dicht bij huis gebleven, maar wonnen op weekbasis wel terrein. Halfgeleideraandelen stonden richting het weekend onder druk door zorgen over de omzet van OpenAI en een bericht van Semafor dat Nvidia zijn kwartaalrapportage mogelijk later zal indienen bij de Amerikaanse beurswaakhond.",
+    "published_at": "2026-12-04 18:37",
+    "scraped_at": "2026-12-04T23:58:45.747972"
+  },
+  {
+    "id": "05a3316abd0fdda0e9e1129edc810e9d",
+    "categorie": "Beursnieuws",
+    "titel": "Aedifica schrapt notering in Amsterdam",
+    "link": "https://www.beurs.nl/Nieuws/887596/Aedifica-schrapt-notering-in-Amsterdam.aspx",
+    "intro": "Aedifica laat zijn aandelen van de beurs in Amsterdam halen, om de noteringsstructuur van het bedrijf te vereenvoudigen. Dit maakte de Belgische vastgoedvennootschap vrijdagavond bekend.",
+    "published_at": "2026-12-04 18:13",
+    "scraped_at": "2026-12-04T23:58:45.747972"
+  },
+  {
     "id": "e5bd3d5eb4d3c35c9deef76d34659528",
     "categorie": "Beursnieuws",
     "titel": "Sif dicht bij nieuw overbruggingskrediet",
     "link": "https://www.beurs.nl/Nieuws/887595/Sif-dicht-bij-nieuw-overbruggingskrediet.aspx",
     "intro": "Sif heeft vrijdag bevestigd dat het zeer vergevorderde gesprekken voert met belangrijke belanghebbenden, waaronder kredietverstrekkers en bepaalde klanten, over een nieuw overbruggingskrediet. Dit bleek nabeurs uit een persbericht van de specialist in funderingsoplossingen voor offshore windparken, dat volgde op een flinke koerssprong van het aandeel richting het weekend.",
     "published_at": "2026-12-04 18:04",
-    "scraped_at": "2026-12-04T17:15:01.681497"
+    "scraped_at": "2026-12-04T23:58:45.747972"
   },
   {
     "id": "2cabb2492fcd117355a1fa8bbb2da7f6",
@@ -15,78 +87,6 @@
     "link": "https://www.beurs.nl/Nieuws/887592/AEX-sluit-positieve-week-licht-hoger-af.aspx",
     "intro": "De Amsterdamse beurs is vrijdag licht hoger geëindigd, mede geholpen door de dalende rentes en olieprijzen. De chipfondsen bleven wel onder druk na een bericht in The Wall Street Journal dat OpenAI achterloopt op zijn interne omzetdoelstellingen voor het vierde kwartaal. Ook hielpen berichten dat Nvidia wellicht zijn kwartaalrapportage zal uitstellen niet mee.",
     "published_at": "2026-12-04 17:53",
-    "scraped_at": "2026-12-04T17:15:01.681497"
-  },
-  {
-    "id": "a3f0900d4a7781d21c3fb75bd5b80544",
-    "categorie": "Beursnieuws",
-    "titel": "Media: Nvidia stelt kwartaalrapportage waarschijnlijk uit",
-    "link": "https://www.beurs.nl/Nieuws/887591/Media-Nvidia-stelt-kwartaalrapportage-waarschijnlijk-uit.aspx",
-    "intro": "Nvidia zal het indienen van zijn kwartaalrapportage waarschijnlijk uitstellen. Dit meldde Semafor vrijdag op basis van bronnen.",
-    "published_at": "2026-12-04 17:40",
-    "scraped_at": "2026-12-04T17:15:01.681497"
-  },
-  {
-    "id": "2fd27553753b06a5c0661a493c6a50d2",
-    "categorie": "Beursnieuws",
-    "titel": "Beursagenda: buitenlandse fondsen",
-    "link": "https://www.beurs.nl/Nieuws/887580/Beursagenda-buitenlandse-fondsen.aspx",
-    "intro": "Hieronder volgen de belangrijkste items op de internationale bedrijfsagenda tot en met maandag 14 december 2026:",
-    "published_at": "2026-12-04 16:30",
-    "scraped_at": "2026-12-04T17:15:01.681497"
-  },
-  {
-    "id": "564556e5d81f9e15e76a282846e7cdde",
-    "categorie": "Beursnieuws",
-    "titel": "Beursagenda: macro-economisch",
-    "link": "https://www.beurs.nl/Nieuws/887583/Beursagenda-macro-economisch.aspx",
-    "intro": "Hieronder volgen de belangrijkste items op de macro-economische agenda tot en met maandag 14 december 2026:",
-    "published_at": "2026-12-04 16:30",
-    "scraped_at": "2026-12-04T17:15:01.681497"
-  },
-  {
-    "id": "d870eac846427e67c26e245bc408003b",
-    "categorie": "Beursnieuws",
-    "titel": "Beursagenda: Nederlandse bedrijven",
-    "link": "https://www.beurs.nl/Nieuws/887579/Beursagenda-Nederlandse-bedrijven.aspx",
-    "intro": "Hieronder volgen de belangrijkste items op de financiële agenda voor Nederland tot en met maandag 14 december 2026:",
-    "published_at": "2026-12-04 16:29",
-    "scraped_at": "2026-12-04T17:15:01.681497"
-  },
-  {
-    "id": "2cf032c4268911c468925bb21294d192",
-    "categorie": "Beursnieuws",
-    "titel": "Consumentenvertrouwen VS verder verbeterd",
-    "link": "https://www.beurs.nl/Nieuws/887578/Consumentenvertrouwen-VS-verder-verbeterd.aspx",
-    "intro": "Het vertrouwen van Amerikaanse consumenten in de economie is in de eerste dagen van december verder verbeterd. Dit bleek vrijdag uit voorlopige cijfers van de Universiteit van Michigan.",
-    "published_at": "2026-12-04 16:13",
-    "scraped_at": "2026-12-04T17:15:01.681497"
-  },
-  {
-    "id": "639cdb0c4e04f36f1f7d01361deb8064",
-    "categorie": "Beursnieuws",
-    "titel": "Wall Street op weg naar verdeelde opening",
-    "link": "https://www.beurs.nl/Nieuws/887564/Wall-Street-op-weg-naar-verdeelde-opening.aspx",
-    "intro": "De Amerikaanse beurzen gaan vrijdag naar verwachting verdeeld van start, waarbij vooral de Nasdaq tegenwind zal ervaren.",
-    "published_at": "2026-12-04 15:13",
-    "scraped_at": "2026-12-04T17:15:01.681497"
-  },
-  {
-    "id": "ca26924c24525eb8a48489cb2548043d",
-    "categorie": "Beursnieuws",
-    "titel": "Update: onverwachte banenkrimp in de VS",
-    "link": "https://www.beurs.nl/Nieuws/887561/Update-onverwachte-banenkrimp-in-de-VS.aspx",
-    "intro": "De werkgelegenheid in de Verenigde Staten is in november onverwachts gedaald met 6.000 banen, terwijl de werkloosheid terugliep naar 4,0 procent. Dit bleek vrijdag uit het banenrapport van het Amerikaanse ministerie van arbeid.",
-    "published_at": "2026-12-04 14:55",
-    "scraped_at": "2026-12-04T17:15:01.681497"
-  },
-  {
-    "id": "ccd13350e35677a65bf13ce1eba2a801",
-    "categorie": "Beursnieuws",
-    "titel": "RELX en Wolters aan kop in groene AEX",
-    "link": "https://www.beurs.nl/Nieuws/887556/RELX-en-Wolters-aan-kop-in-groene-AEX.aspx",
-    "intro": "De Amsterdamse beurs kon vrijdagmiddag de ochtendverliezen wegpoetsen.",
-    "published_at": "2026-12-04 13:52",
-    "scraped_at": "2026-12-04T17:15:01.681497"
+    "scraped_at": "2026-12-04T23:58:45.747972"
   }
 ]
