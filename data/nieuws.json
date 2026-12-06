@@ -1,29 +1,38 @@
 [
   {
-    "id": "0a2c8c11485d65a81c97ec5c0c4145ee",
+    "id": "9444b3966c54aa552d0814c36c4add84",
     "categorie": "Beursnieuws",
-    "titel": "AEX neemt voorschot op eindejaarsrally",
-    "link": "https://www.beurs.nl/Nieuws/887631/AEX-neemt-voorschot-op-eindejaarsrally.aspx",
-    "intro": "De Amsterdamse beurs is afgelopen week flink gestegen en nam zo in de eerste week van december een voorschot op een mogelijke eindejaarsrally.",
-    "published_at": "2026-12-05 13:06",
-    "scraped_at": "2026-12-06T03:43:07.033055"
+    "titel": "Fed komende week aan zet",
+    "link": "https://www.beurs.nl/Nieuws/887640/Fed-komende-week-aan-zet.aspx",
+    "intro": "De komende beursweek staat in het teken van het rentebesluit van de Federal Reserve, waarbij wordt gerekend op een renteverhoging van 25 basispunten, ondanks een onverwacht zwak banenrapport afgelopen vrijdag. Amerikaanse inflatiecijfers komen een dag te laat voor de Fed om mee te nemen in het rentebesluit.",
+    "published_at": "2026-12-06 12:53",
+    "scraped_at": "2026-12-06T12:40:50.179722"
   },
   {
-    "id": "309cb3ef8969867d5942bd32573858b9",
+    "id": "e6459dd062c44d0a328a40b01d0afe79",
     "categorie": "Beursnieuws",
-    "titel": "Update: Nvidia stelt kwartaalverslag uit vanwege tekortkomingen interne controles",
-    "link": "https://www.beurs.nl/Nieuws/884406/Update-Nvidia-stelt-kwartaalverslag-uit-vanwege-tekortkomingen-interne-controles.aspx",
-    "intro": "Nvidia heeft vrijdagavond laat bevestigd dat het de indiening van zijn 10-Q rapport zal uitstellen, met de mededeling dat het halen van de deadline \"onredelijke inspanningen of kosten\" zou vergen.",
-    "published_at": "2026-12-05 12:51",
-    "scraped_at": "2026-12-06T03:43:07.033055"
+    "titel": "Anthropic en OpenAI beperken cryptografisch onderzoek",
+    "link": "https://www.beurs.nl/Nieuws/887638/Anthropic-en-OpenAI-beperken-cryptografisch-onderzoek.aspx",
+    "intro": "OpenAI en Anthropic gaan de toegang tot cryptografisch onderzoek beperken en de openbaarmaking van hun bevindingen afstemmen met de Amerikaanse overheid, uit bezorgdheid dat doorbraken van AI-laboratoria de veiligheid van het internet zouden kunnen ondermijnen. Dit blijkt uit een gezamenlijke verklaring waarmee de bedrijven dit weekend kwamen.",
+    "published_at": "2026-12-06 12:33",
+    "scraped_at": "2026-12-06T12:40:50.179722"
   },
   {
-    "id": "c6b051337d700da6ee9cef7ebb982977",
-    "categorie": "",
-    "titel": "Vooruitblik: Fed-rentebesluit, Broadcom en 23/5 handel in de VS",
-    "link": "https://www.iex.nl/artikel/887544/Vooruitblik-Fed-rentebesluit-Broadcom-en-23-5-handel-in-de-VS.aspx",
-    "intro": "",
-    "published_at": "2026-12-05 09:25",
-    "scraped_at": "2026-12-06T03:43:07.033055"
+    "id": "b73af1e29284d885dac553c82b7f54b3",
+    "categorie": "IEX Nieuws",
+    "titel": "Experts én beleggers zien kansen in deze vier aandelen",
+    "link": "https://www.beurs.nl/Artikel/887235/Experts-en-beleggers-zien-kansen-in-deze-vier-aandelen.aspx",
+    "intro": "Het sentiment onder beleggingsexperts is als een blad aan de boom omgeslagen, zo blijkt uit de beursenquête van Corné van Zeijl van Cardano.",
+    "published_at": "2026-12-06 12:00",
+    "scraped_at": "2026-12-06T12:40:50.179722"
+  },
+  {
+    "id": "1f95eb647e1e5fd0a6219091e1eeeba4",
+    "categorie": "Beursnieuws",
+    "titel": "Theon uitblinker op Damrak na overnamenieuws",
+    "link": "https://www.beurs.nl/Nieuws/887637/Theon-uitblinker-op-Damrak-na-overnamenieuws.aspx",
+    "intro": "De Amsterdamse beurs steeg afgelopen week ruim boven de 1.100 punten, waarbij de meeste aandelen winsten boekten. Dat gold niet voor Ahold Delhaize, Prosus en Adyen, die verliezen moesten incasseren.",
+    "published_at": "2026-12-06 11:05",
+    "scraped_at": "2026-12-06T12:40:50.179722"
   }
 ]
