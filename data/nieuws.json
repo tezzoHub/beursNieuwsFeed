@@ -1,47 +1,92 @@
 [
   {
-    "id": "2cff2acb3a673c7fc4f91eb5471e01bc",
-    "categorie": "Beursnieuws",
-    "titel": "Mercedes-Benz weet met vakbondsdeal fabriekssluitingen te voorkomen",
-    "link": "https://www.beurs.nl/Nieuws/887643/Mercedes-Benz-weet-met-vakbondsdeal-fabriekssluitingen-te-voorkomen.aspx",
-    "intro": "Mercedes-Benz heeft een akkoord bereikt met de vakbonden om fabriekssluitingen in Duitsland te voorkomen. Dit meldden de betrokkenen dit weekend in een gezamenlijk persbericht.",
-    "published_at": "2026-12-06 20:03",
-    "scraped_at": "2026-12-07T02:24:45.424663"
+    "id": "1a37ec526938ffa8c5303ec84969bfb7",
+    "categorie": "Nieuws",
+    "titel": "22 procent minder uitstoot broeikasgassen in Nederland sinds 1990",
+    "link": "https://www.ieximpact.nl/artikel/887693/22-procent-minder-uitstoot-broeikasgassen-in-Nederland-sinds-1990.aspx",
+    "intro": "Sinds 1990 is Nederland rijker geworden, de bevolking is gegroeid en de economie is meer dan verdubbeld. Toch stootte de Nederlandse economie volgens het CBS in 2025 22% minder broeikasgassen uit dan 35 jaar daarvoor. Vooral bedrijven zijn efficiënter met energie gaan omgaan. De afgelopen tien jaar is die ontwikkeling in een stroomversnelling geraakt.",
+    "published_at": "2026-12-07 12:50",
+    "scraped_at": "2026-12-07T11:55:21.627065"
   },
   {
-    "id": "9444b3966c54aa552d0814c36c4add84",
+    "id": "90f1db3c79e9f4993f22d27af8e975b6",
     "categorie": "Beursnieuws",
-    "titel": "Fed komende week aan zet",
-    "link": "https://www.beurs.nl/Nieuws/887640/Fed-komende-week-aan-zet.aspx",
-    "intro": "De komende beursweek staat in het teken van het rentebesluit van de Federal Reserve, waarbij wordt gerekend op een renteverhoging van 25 basispunten, ondanks een onverwacht zwak banenrapport afgelopen vrijdag. Amerikaanse inflatiecijfers komen een dag te laat voor de Fed om mee te nemen in het rentebesluit.",
-    "published_at": "2026-12-06 12:53",
-    "scraped_at": "2026-12-07T02:24:45.424663"
+    "titel": "AI-zorgen drukken op groene Europese beurzen",
+    "link": "https://www.beurs.nl/Nieuws/887730/AI-zorgen-drukken-op-groene-Europese-beurzen.aspx",
+    "intro": "De Europese beurzen noteerden maandag rond het middaguur overwegend hoger. Technologiefondsen stonden wel onder druk door zorgen over kunstmatige intelligentie.",
+    "published_at": "2026-12-07 12:41",
+    "scraped_at": "2026-12-07T11:55:21.627065"
   },
   {
-    "id": "e6459dd062c44d0a328a40b01d0afe79",
+    "id": "e40695d499120a64299fcbdf908107ed",
     "categorie": "Beursnieuws",
-    "titel": "Anthropic en OpenAI beperken cryptografisch onderzoek",
-    "link": "https://www.beurs.nl/Nieuws/887638/Anthropic-en-OpenAI-beperken-cryptografisch-onderzoek.aspx",
-    "intro": "OpenAI en Anthropic gaan de toegang tot cryptografisch onderzoek beperken en de openbaarmaking van hun bevindingen afstemmen met de Amerikaanse overheid, uit bezorgdheid dat doorbraken van AI-laboratoria de veiligheid van het internet zouden kunnen ondermijnen. Dit blijkt uit een gezamenlijke verklaring waarmee de bedrijven dit weekend kwamen.",
-    "published_at": "2026-12-06 12:33",
-    "scraped_at": "2026-12-07T02:24:45.424663"
+    "titel": "KBC Securities: inkomsten CVC komen later binnen",
+    "link": "https://www.beurs.nl/Nieuws/887727/KBC-Securities-inkomsten-CVC-komen-later-binnen.aspx",
+    "intro": "KBC Securities verwacht dat CVC een deel van zijn winstdeling uit fondsen later ontvangt dan eerder gedacht. Daarnaast verlaagde het beurshuis de reële waarde van 14,70 naar 14,30 euro per aandeel. Het koersdoel van 14,70 euro en het Houden advies blijven ongewijzigd. Dit bleek maandag uit een analistenrapport.",
+    "published_at": "2026-12-07 11:54",
+    "scraped_at": "2026-12-07T11:55:21.627065"
   },
   {
-    "id": "b73af1e29284d885dac553c82b7f54b3",
-    "categorie": "IEX Nieuws",
-    "titel": "Experts én beleggers zien kansen in deze vier aandelen",
-    "link": "https://www.beurs.nl/Artikel/887235/Experts-en-beleggers-zien-kansen-in-deze-vier-aandelen.aspx",
-    "intro": "Het sentiment onder beleggingsexperts is als een blad aan de boom omgeslagen, zo blijkt uit de beursenquête van Corné van Zeijl van Cardano.",
-    "published_at": "2026-12-06 12:00",
-    "scraped_at": "2026-12-07T02:24:45.424663"
+    "id": "a85a0a492d723fe516d85eb20646cf37",
+    "categorie": "Beursnieuws",
+    "titel": "Video: nieuw handelsconflict China en VS dreigt",
+    "link": "https://www.beurs.nl/Nieuws/887726/Video-nieuw-handelsconflict-China-en-VS-dreigt.aspx",
+    "intro": "Het handelsbestand tussen de VS en China loopt eind januari af, wat betekent dat de twee landen voor die tijd tot een nieuwe overeenkomst moeten komen, anders gaan de heffingen van Washington op de import van Chinese goederen omhoog.",
+    "published_at": "2026-12-07 11:40",
+    "scraped_at": "2026-12-07T11:55:21.627065"
   },
   {
-    "id": "1f95eb647e1e5fd0a6219091e1eeeba4",
+    "id": "bbcb09a2862a37935b3f9e1398806417",
     "categorie": "Beursnieuws",
-    "titel": "Theon uitblinker op Damrak na overnamenieuws",
-    "link": "https://www.beurs.nl/Nieuws/887637/Theon-uitblinker-op-Damrak-na-overnamenieuws.aspx",
-    "intro": "De Amsterdamse beurs steeg afgelopen week ruim boven de 1.100 punten, waarbij de meeste aandelen winsten boekten. Dat gold niet voor Ahold Delhaize, Prosus en Adyen, die verliezen moesten incasseren.",
-    "published_at": "2026-12-06 11:05",
-    "scraped_at": "2026-12-07T02:24:45.424663"
+    "titel": "Update: tragere groei economie eurozone bevestigd",
+    "link": "https://www.beurs.nl/Nieuws/887721/Update-tragere-groei-economie-eurozone-bevestigd.aspx",
+    "intro": "De economie in de eurozone is in het derde kwartaal iets minder hard gegroeid dan in de drie maanden ervoor, terwijl er op jaarbasis een lichte groeiversnelling was. Dit bleek maandag uit de definitieve cijfers van Eurostat.",
+    "published_at": "2026-12-07 11:36",
+    "scraped_at": "2026-12-07T11:55:21.627065"
+  },
+  {
+    "id": "633c39d881c2773b0b1484d3e45560ff",
+    "categorie": "Beursnieuws",
+    "titel": "AEX houdt hoofd koel te midden van onrust rond AI en Nvidia",
+    "link": "https://www.beurs.nl/Nieuws/887720/AEX-houdt-hoofd-koel-te-midden-van-onrust-rond-AI-en-Nvidia.aspx",
+    "intro": "De Amsterdamse beurs noteerde maandagochtend hoger. Beleggers leken zich weinig aan te trekken van een overwegend negatieve handelssessie in Azië en forse koersverliezen op Wall Street vrijdag. De chippers stonden wel onder druk.",
+    "published_at": "2026-12-07 11:12",
+    "scraped_at": "2026-12-07T11:55:21.627065"
+  },
+  {
+    "id": "f9b04ad7bfb93d134e7636d3f6bd08e9",
+    "categorie": "Beursnieuws",
+    "titel": "Media: EU wil afhankelijkheid van China afbouwen",
+    "link": "https://www.beurs.nl/Nieuws/887715/Media-EU-wil-afhankelijkheid-van-China-afbouwen.aspx",
+    "intro": "De Europese Commissie komt met een pakket maatregelen dat de afhankelijkheid van risicovolle buitenlandse leveranciers van kritieke goederen en diensten moet verminderen, vooral van leveranciers uit China. Dit meldde Bloomberg maandag op basis van een conceptvoorstel.",
+    "published_at": "2026-12-07 10:32",
+    "scraped_at": "2026-12-07T11:55:21.627065"
+  },
+  {
+    "id": "d096cb71eb08ab7d2f08951852b2a469",
+    "categorie": "Eindejaarstips",
+    "titel": "J.P. Morgan AM blijft voor 2027 positief over aandelen",
+    "link": "https://www.iex.nl/artikel/887687/JP-Morgan-AM-blijft-voor-2027-positief-over-aandelen.aspx",
+    "intro": "Dat Europese bedrijven de afgelopen jaren niet vooraan stonden bij de ontwikkeling van AI hoeft helemaal geen nadeel te zijn. Volgens de strategen kan dat in de volgende fase van de AI-revolutie juist in hun voordeel werken.",
+    "published_at": "2026-12-07 10:15",
+    "scraped_at": "2026-12-07T11:55:21.627065"
+  },
+  {
+    "id": "5090dc51fe76c82a3189c209befb0ad6",
+    "categorie": "Beursnieuws",
+    "titel": "ABN Amro zet Vopak op de kooplijst",
+    "link": "https://www.beurs.nl/Nieuws/887711/ABN-Amro-zet-Vopak-op-de-kooplijst.aspx",
+    "intro": "ABN Amro Oddo heeft maandag het advies voor Vopak verhoogd naar Outpform en het koersdoel van 57,00 naar 67,00 euro. Dit bleek uit een analistenrapport.",
+    "published_at": "2026-12-07 10:00",
+    "scraped_at": "2026-12-07T11:55:21.627065"
+  },
+  {
+    "id": "622f2692bd693f96bdc57b99c14e14dc",
+    "categorie": "Must read",
+    "titel": "Must read: Chippers gaan herstellen!?",
+    "link": "https://www.iex.nl/artikel/887189/Must-read-Chippers-gaan-herstellen.aspx",
+    "intro": "Plus: centrale banken stutten beurzen, energietransitie is niet te stuiten, de effecten van de verruimde openingstijden van Wall Street, en méér.",
+    "published_at": "2026-12-07 10:00",
+    "scraped_at": "2026-12-07T11:55:21.627065"
   }
 ]
