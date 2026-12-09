@@ -1,92 +1,92 @@
 [
   {
-    "id": "c99cecf9ffeee5a50ed983aba25a1815",
+    "id": "0a474df1d0f2ee4ee61faf4615924d5e",
     "categorie": "Beursnieuws",
-    "titel": "Beursupdate: AEX op Wall Street",
-    "link": "https://www.beurs.nl/Nieuws/887946/Beursupdate-AEX-op-Wall-Street.aspx",
-    "intro": "Op Wall Street zijn dinsdag zes van de acht AEX-bedrijven hoger gesloten ten opzichte van het slot in Amsterdam. Shell was de sterkste stijger.",
-    "published_at": "2026-12-08 22:26",
-    "scraped_at": "2026-12-08T23:41:53.396017"
+    "titel": "Deutsche Bank verlaagt koersdoel Volkswagen na nieuwe omzetwaarschuwing",
+    "link": "https://www.beurs.nl/Nieuws/887993/Deutsche-Bank-verlaagt-koersdoel-Volkswagen-na-nieuwe-omzetwaarschuwing.aspx",
+    "intro": "Deutsche Bank heeft woensdag het koersdoel voor Volkswagen verlaagd van 100 naar 90 euro, maar met handhaving van het koopadvies. Dit bleek vanochtend uit een analistenrapport.",
+    "published_at": "2026-12-09 08:45",
+    "scraped_at": "2026-12-09T07:59:40.648873"
   },
   {
-    "id": "066560440a8bb27a67cb07274244bccc",
-    "categorie": "Beursnieuws",
-    "titel": "Tesla uit de gratie op hoger Wall Street",
-    "link": "https://www.beurs.nl/Nieuws/887945/Tesla-uit-de-gratie-op-hoger-Wall-Street.aspx",
-    "intro": "De Amerikaanse beurzen zijn dinsdag hoger gesloten, in afwachting van een rentebesluit van de Fed, maar de AI-industrie bleef uit de gratie, evenals Tesla, na de afgeblazen fusie met SpaceX.",
-    "published_at": "2026-12-08 22:19",
-    "scraped_at": "2026-12-08T23:41:53.396017"
+    "id": "129bf4bd156ed9d93210f6813ebec649",
+    "categorie": "Voorbeurs",
+    "titel": "Zet je schrap voor de drukste dag van de week met Fed, Nvidia en Broadcom",
+    "link": "https://www.beurs.nl/Artikel/887925/Zet-je-schrap-voor-de-drukste-dag-van-de-week-met-Fed-Nvidia-en-Broadcom.aspx",
+    "intro": "Openingsindicatie: +0,1%. Drukste beursdag van de week met rentebesluit Federal Reserve (kwartje verhoging), cijfers Broadcom en uitgestelde kwartaalrapportage Nvidia. Randstad keert terug naar de AEX. En nieuwe omzetwaarschuwing Volkswagen.",
+    "published_at": "2026-12-09 08:25",
+    "scraped_at": "2026-12-09T07:59:40.648873"
   },
   {
-    "id": "a10d826b7ab87e01afc73fd1311251b1",
+    "id": "3ec0090f66f796e54ae0f15a83577553",
     "categorie": "Beursnieuws",
-    "titel": "Olieprijs stijgt",
-    "link": "https://www.beurs.nl/Nieuws/887943/Olieprijs-stijgt.aspx",
-    "intro": "De olieprijs is dinsdag weer gestegen tot meer dan 90 dollar voor een vat Brent-olie, nadat nieuwe aanvallen op olietankers in het Midden-Oosten weinig impact hadden op de afweging van oliehandelaren over de risico's voor het wereldwijde aanbod.",
-    "published_at": "2026-12-08 21:38",
-    "scraped_at": "2026-12-08T23:41:53.396017"
+    "titel": "Samsung koopt Modexus Solutions voor ruim $14 miljard",
+    "link": "https://www.beurs.nl/Nieuws/887991/Samsung-koopt-Modexus-Solutions-voor-ruim-14-miljard.aspx",
+    "intro": "Samsung Electronics heeft een akkoord bereikt over de overname van Modexus Solutions voor 267,35 dollar per aandeel in contanten, goed voor een totale overnamesom van ongeveer 14,5 miljard dollar. Dit maakten de twee bedrijven woensdag bekend.",
+    "published_at": "2026-12-09 08:21",
+    "scraped_at": "2026-12-09T07:59:40.648873"
   },
   {
-    "id": "bed9e89049a314787a1a573eddcd74d4",
+    "id": "93c59c03446fc5fcad1be11fdf563f33",
     "categorie": "Beursnieuws",
-    "titel": "Wall Street op winst",
-    "link": "https://www.beurs.nl/Nieuws/887940/Wall-Street-op-winst.aspx",
-    "intro": "De Amerikaanse beurzen stonden dinsdagavond licht hoger, maar de AI-industrie bleef uit de gratie, na twee negatieve handelssessies met dalingen in de technologiesector.",
-    "published_at": "2026-12-08 20:12",
-    "scraped_at": "2026-12-08T23:41:53.396017"
+    "titel": "Duitse export gedaald in oktober",
+    "link": "https://www.beurs.nl/Nieuws/887989/Duitse-export-gedaald-in-oktober.aspx",
+    "intro": "De Duitse export is in oktober gedaald, terwijl de import iets toenam. Dit bleek woensdag uit cijfers van Destatis.",
+    "published_at": "2026-12-09 08:11",
+    "scraped_at": "2026-12-09T07:59:40.648873"
   },
   {
-    "id": "646d00d3a72163eaaed63d7a5986abb6",
+    "id": "3a37153811e1a4f54deab039f35770ff",
     "categorie": "Beursnieuws",
-    "titel": "Randstad keert terug in AEX",
-    "link": "https://www.beurs.nl/Nieuws/887939/Randstad-keert-terug-in-AEX.aspx",
-    "intro": "Randstad keert deze maand terug in de AEX index. Dit maakte beursexploitant Euronext dinsdag bekend.",
-    "published_at": "2026-12-08 19:51",
-    "scraped_at": "2026-12-08T23:41:53.396017"
+    "titel": "Vlakke opening AEX voorzien",
+    "link": "https://www.beurs.nl/Nieuws/887987/Vlakke-opening-AEX-voorzien.aspx",
+    "intro": "De Amsterdamse beurs gaat woensdag een vlakke opening tegemoet. Futures op de AEX noteerden ruim een half uur voor de openingsgong fractioneel hoger. Dinsdag eindigde de hoofdgraadmeter nog nipt in het rood op 1.122,37 punten.",
+    "published_at": "2026-12-09 08:03",
+    "scraped_at": "2026-12-09T07:59:40.648873"
   },
   {
-    "id": "baaf683aa5d058103df28a32b37f3fac",
+    "id": "be54ac1d7bf22f5abd5183a12da62eef",
     "categorie": "Beursnieuws",
-    "titel": "Volkswagen geeft nieuwe omzetwaarschuwing",
-    "link": "https://www.beurs.nl/Nieuws/887938/Volkswagen-geeft-nieuwe-omzetwaarschuwing.aspx",
-    "intro": "Volkswagen verwacht dat de omzet dit jaar nog lager uitvalt dan eerder al was aangekondigd als gevolg van herstructureringsmaatregelen. Dit maakte de Duitse autofabrikant dinsdagavond bekend.",
-    "published_at": "2026-12-08 19:10",
-    "scraped_at": "2026-12-08T23:41:53.396017"
+    "titel": "TUI haalt outlook en verhoogt dividend",
+    "link": "https://www.beurs.nl/Nieuws/887982/TUI-haalt-outlook-en-verhoogt-dividend.aspx",
+    "intro": "De winstgevendheid van TUI is in het boekjaar 2026 uitgekomen aan de bovenkant van de outlook. Dit maakte de reisorganisatie woensdagochtend bekend, tegelijk met een dividendverhoging.",
+    "published_at": "2026-12-09 07:54",
+    "scraped_at": "2026-12-09T07:59:40.648873"
   },
   {
-    "id": "8c2294328c657936d9809275d29feabc",
+    "id": "4f2db08e11ea9389addd8660e05adf8b",
     "categorie": "Beursnieuws",
-    "titel": "Europese beurzen sluiten lager",
-    "link": "https://www.beurs.nl/Nieuws/887937/Europese-beurzen-sluiten-lager.aspx",
-    "intro": "De Europese beurzen zijn dinsdag lager gesloten, nadat halfgeleideraandelen hun winsten deels verspeelden en Nvidia weer onder druk stond op Wall Street.",
-    "published_at": "2026-12-08 18:50",
-    "scraped_at": "2026-12-08T23:41:53.396017"
+    "titel": "Aziatische beurzen in het rood",
+    "link": "https://www.beurs.nl/Nieuws/887978/Aziatische-beurzen-in-het-rood.aspx",
+    "intro": "De Aziatische aandelenmarkten stonden woensdag onder druk.",
+    "published_at": "2026-12-09 07:27",
+    "scraped_at": "2026-12-09T07:59:40.648873"
   },
   {
-    "id": "3380145502346fce1fa5cad0cc04c58a",
+    "id": "2a445b6ab887ae66aa113247b9b98842",
     "categorie": "Beursnieuws",
-    "titel": "Media: Justitie VS beticht Chinese topman van smokkelen Nvidia-chips",
-    "link": "https://www.beurs.nl/Nieuws/887936/Media-Justitie-VS-beticht-Chinese-topman-van-smokkelen-Nvidia-chips.aspx",
-    "intro": "Het Amerikaanse ministerie van Justitie heeft een Chinese zakenman ervan beschuldigd met andere zakenlieden namens Megaspeed International te hebben samengespannen om computerservers met krachtige chips van Nvidia naar China te sluizen. Dat meldde persbureau Bloomberg dinsdag.",
-    "published_at": "2026-12-08 18:46",
-    "scraped_at": "2026-12-08T23:41:53.396017"
+    "titel": "DSM-Firmenich rondt desinvestering Animal Nutrition & Health begin 2027 af",
+    "link": "https://www.beurs.nl/Nieuws/887979/DSM-Firmenich-rondt-desinvestering-Animal-Nutrition-Health-begin-2027-af.aspx",
+    "intro": "DSM-Firmenich verwacht de verkoop van de divisie Animal Nutrition  Health af te kunnen ronden in het eerste kwartaal van 2027. Dit meldde het bedrijf woensdagochtend.",
+    "published_at": "2026-12-09 07:26",
+    "scraped_at": "2026-12-09T07:59:40.648873"
   },
   {
-    "id": "81f1c7e9d3361df43c993ba715117bf0",
+    "id": "4c1a0a43f6dc3522ab9123362b956c05",
     "categorie": "Beursnieuws",
-    "titel": "Randstad keert terug in AEX",
-    "link": "https://www.beurs.nl/Nieuws/887935/Randstad-keert-terug-in-AEX.aspx",
-    "intro": "Het aandeel Randstad keert deze maand terug in de AEX. Dit bleek dinsdagavond uit de kwartaalherziening van de beursuitbater Euronext.",
-    "published_at": "2026-12-08 18:37",
-    "scraped_at": "2026-12-08T23:41:53.396017"
+    "titel": "Stijging Chinese producentenprijzen vlakt af",
+    "link": "https://www.beurs.nl/Nieuws/887976/Stijging-Chinese-producentenprijzen-vlakt-af.aspx",
+    "intro": "De producentenprijzen in China zijn in november opnieuw gestegen, maar wel in een minder hoog tempo. Dit bleek woensdag uit Chinese overheidscijfers.",
+    "published_at": "2026-12-09 07:15",
+    "scraped_at": "2026-12-09T07:59:40.648873"
   },
   {
-    "id": "f32d7f90a66c6ea00540ac84d897f9a7",
+    "id": "602f8bf5f98e09b4cf4744b79d037962",
     "categorie": "Beursnieuws",
-    "titel": "Retail Estates rolt netwerk van laadpalen verder uit",
-    "link": "https://www.beurs.nl/Nieuws/887933/Retail-Estates-rolt-netwerk-van-laadpalen-verder-uit.aspx",
-    "intro": "Retail Estates gaat in samenwerking met de laadpalenbeheerders Sparki en Electra publieke snellaadpalen installeren in België en Nederland. Dit meldde de specialist in retailparken dinsdagavond.",
-    "published_at": "2026-12-08 18:22",
-    "scraped_at": "2026-12-08T23:41:53.396017"
+    "titel": "Chinese inflatie stijgt opnieuw minder hard",
+    "link": "https://www.beurs.nl/Nieuws/887975/Chinese-inflatie-stijgt-opnieuw-minder-hard.aspx",
+    "intro": "De Chinese consumentenprijzen zijn in november opnieuw in een iets lager tempo gestegen. Dit bleek woensdag uit overheidscijfers.",
+    "published_at": "2026-12-09 07:11",
+    "scraped_at": "2026-12-09T07:59:40.648873"
   }
 ]
