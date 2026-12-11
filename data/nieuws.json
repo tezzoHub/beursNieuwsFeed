@@ -1,92 +1,92 @@
 [
   {
-    "id": "aa74a29b5bbf141635aefebca249fe3a",
+    "id": "b7791bcc16f56eb253516c8d0ef4cd69",
     "categorie": "Beursnieuws",
-    "titel": "AEX kleurt vrijwel volledig rood",
-    "link": "https://www.beurs.nl/Nieuws/888207/AEX-kleurt-vrijwel-volledig-rood.aspx",
-    "intro": "De Amsterdamse beurs koerste donderdagochtend in het rood. Rond elf uur daalde de AEX met 0,6 procent tot 1.114,52 punten.",
-    "published_at": "2026-12-10 11:15",
-    "scraped_at": "2026-12-10T11:21:39.147041"
+    "titel": "Flinke groei Costco",
+    "link": "https://www.beurs.nl/Nieuws/888294/Flinke-groei-Costco.aspx",
+    "intro": "Costco Wholesale is in het eerste kwartaal van zijn lopende boekjaar met dubbele cijfers gegroeid. Dit bleek donderdagavond uit de cijfers van de Amerikaanse groothandelsketen.",
+    "published_at": "2026-12-10 23:29",
+    "scraped_at": "2026-12-11T04:32:40.146017"
   },
   {
-    "id": "3cc6839ae61f072f137a9ff36bcfbe85",
+    "id": "7ad28bbb46bc54da372d550db0bd65b6",
     "categorie": "Beursnieuws",
-    "titel": "\"Handel in vloeibaar aardgas dreigt verliesgevend te worden\"",
-    "link": "https://www.beurs.nl/Nieuws/888204/Handel-in-vloeibaar-aardgas-dreigt-verliesgevend-te-worden.aspx",
-    "intro": "De handel in vloeibaar aardgas dreigt tussen 2030 en 2034 verliesgevend te worden, omdat overaanbod tot hoge kosten kan leiden. Dit stelde Bain  Company in een donderdag gepubliceerd onderzoek.",
-    "published_at": "2026-12-10 10:21",
-    "scraped_at": "2026-12-10T11:21:39.147041"
+    "titel": "Beursupdate: AEX op Wall Street",
+    "link": "https://www.beurs.nl/Nieuws/888292/Beursupdate-AEX-op-Wall-Street.aspx",
+    "intro": "Op Wall Street zijn donderdag zeven van de acht AEX-bedrijven lager gesloten ten opzichte van het slot in Amsterdam.",
+    "published_at": "2026-12-10 22:22",
+    "scraped_at": "2026-12-11T04:32:40.146017"
   },
   {
-    "id": "2306b0d24cc96c710b93f7c1c43a6953",
+    "id": "e1983fa58183235774747d7bd2c274f7",
     "categorie": "Beursnieuws",
-    "titel": "Nscale pauzeert werk aan Anthropic-datacenter",
-    "link": "https://www.beurs.nl/Nieuws/888199/Nscale-pauzeert-werk-aan-Anthropic-datacenter.aspx",
-    "intro": "Nscale, een door Nvidia gesteunde bouwer van datacenters voor kunstmatige intelligentie, pauzeert de werkzaamheden aan een project in West Virginia dat rekenkracht moet leveren aan Anthropic. Dit werd donderdag bekendgemaakt.",
-    "published_at": "2026-12-10 10:10",
-    "scraped_at": "2026-12-10T11:21:39.147041"
+    "titel": "Verkoopgolf op Wall Street door rentevrees en AI-zorgen",
+    "link": "https://www.beurs.nl/Nieuws/888291/Verkoopgolf-op-Wall-Street-door-rentevrees-en-AI-zorgen.aspx",
+    "intro": "De Amerikaanse beurzen zijn donderdag flink lager geëindigd, nadat inflatiecijfers weinig veranderden aan het beeld dat de Federal Reserve de rente volgend jaar verder zal verhogen.",
+    "published_at": "2026-12-10 22:18",
+    "scraped_at": "2026-12-11T04:32:40.146017"
   },
   {
-    "id": "0d9104b132c1789326bf37dfda3ef664",
-    "categorie": "Must read",
-    "titel": "Must read: Vergrijzing raakt Nederlandse huizenmarkt flink",
-    "link": "https://www.iex.nl/artikel/887848/Must-read-Vergrijzing-raakt-Nederlandse-huizenmarkt-flink.aspx",
-    "intro": "Plus: Buffetts invloed is blijvend, Fed verhoogt de rente, slecht jaar voor goud, de comeback van de dollar, opwarming aarde gaat gewoon verder, en meer.",
-    "published_at": "2026-12-10 10:00",
-    "scraped_at": "2026-12-10T11:21:39.147041"
-  },
-  {
-    "id": "822d4401e6ad6b515da366c039e1710b",
+    "id": "18418a46a35e31c16dae6794c53eec83",
     "categorie": "Beursnieuws",
-    "titel": "Zwitserse centrale bank houdt rente weer op nul",
-    "link": "https://www.beurs.nl/Nieuws/888198/Zwitserse-centrale-bank-houdt-rente-weer-op-nul.aspx",
-    "intro": "De Zwitserse centrale bank heeft de rente opnieuw op nul gehouden. Dit bleek donderdag uit het rentebesluit van de centrale bank.",
-    "published_at": "2026-12-10 09:46",
-    "scraped_at": "2026-12-10T11:21:39.147041"
+    "titel": "Media: Nvidia wil chipssmokkel tegengaan met verhuurmodel",
+    "link": "https://www.beurs.nl/Nieuws/888290/Media-Nvidia-wil-chipssmokkel-tegengaan-met-verhuurmodel.aspx",
+    "intro": "Nvidia wil zijn AI-infrastructuur voortaan verhuren aan buitenlandse klanten om te voorkomen dat de chips naar China worden gesmokkeld. Dit plan zou CEO Jensen Huang donderdag uiteen hebben gezet tijdens een nieuwe hoorzitting in het Amerikaanse Huis van Afgevaardigden.",
+    "published_at": "2026-12-10 22:01",
+    "scraped_at": "2026-12-11T04:32:40.146017"
   },
   {
-    "id": "788a286f183f318e17e02f6efb801145",
+    "id": "1d634f8824b14eb6c18444fc8be3bad1",
     "categorie": "Beursnieuws",
-    "titel": "AEX lager van start gegaan",
-    "link": "https://www.beurs.nl/Nieuws/888193/AEX-lager-van-start-gegaan.aspx",
-    "intro": "De Amsterdamse beurs is donderdag lager geopend, nadat de Amerikaanse Federal Reserve woensdagavond de rente verhoogde en hintte op meer renteverhogingen in 2027.",
-    "published_at": "2026-12-10 09:19",
-    "scraped_at": "2026-12-10T11:21:39.147041"
+    "titel": "Olieprijzen stabiliseren",
+    "link": "https://www.beurs.nl/Nieuws/888288/Olieprijzen-stabiliseren.aspx",
+    "intro": "De olieprijzen zijn donderdag gestabiliseerd ten opzichte van een dag eerder. De settlement van West Texas Intermediate was 81,91 dollar, waarmee een vat 0,1 procent goedkoper werd dan woensdag. Een vat Brent kostte op het slot 90,18 dollar en werd zo 0,5 procent duurder dan een dag eerder.",
+    "published_at": "2026-12-10 21:14",
+    "scraped_at": "2026-12-11T04:32:40.146017"
   },
   {
-    "id": "b0c3853bda4669497e7dcf5db6e15f2d",
-    "categorie": "Nieuws",
-    "titel": "Mismatch vraag en aanbod vertraagt groei Nederlandse impactinvesteringen",
-    "link": "https://www.ieximpact.nl/artikel/887719/Mismatch-vraag-en-aanbod-vertraagt-groei-Nederlandse-impactinvesteringen.aspx",
-    "intro": "De Nederlandse markt voor impactbeleggen is in vijf jaar tijd meer dan verdubbeld tot € 109 miljard. Geld is er genoeg, maar toch komen gespecialiseerde fondsen en projecten moeilijk aan financiering en blijven belangrijke maatschappelijke thema's onderbelicht.",
-    "published_at": "2026-12-10 09:10",
-    "scraped_at": "2026-12-10T11:21:39.147041"
-  },
-  {
-    "id": "7e11345bf273bedef65936e4344f1030",
+    "id": "abaa3326ccf9c13fe8a56c1f74963f7c",
     "categorie": "Beursnieuws",
-    "titel": "Deutsche Bank verlaagt koersdoel Prosus stevig",
-    "link": "https://www.beurs.nl/Nieuws/888188/Deutsche-Bank-verlaagt-koersdoel-Prosus-stevig.aspx",
-    "intro": "Deutsche Bank heeft donderdag het koersdoel voor Prosus verlaagd van 71,00 naar 58,00 euro, maar handhaafde het koopadvies. Dit bleek uit een sectorrapport van de Duitse bank met de vooruitzichten voor Europese media- en internetbedrijven voor 2027.",
-    "published_at": "2026-12-10 08:47",
-    "scraped_at": "2026-12-10T11:21:39.147041"
+    "titel": "Donkerrode koersenborden op Wall Street",
+    "link": "https://www.beurs.nl/Nieuws/888286/Donkerrode-koersenborden-op-Wall-Street.aspx",
+    "intro": "De Amerikaanse beurzen noteerden donderdag flink lager, terwijl Nvidia stevig onder druk stond na het indienen van zijn uitgestelde 10-Q rapport en Amerikaanse inflatiecijfers weinig veranderen aan het beeld dat de Federal Reserve de rente volgend jaar verder zal moeten verhogen.",
+    "published_at": "2026-12-10 19:51",
+    "scraped_at": "2026-12-11T04:32:40.146017"
   },
   {
-    "id": "1a0bb78a4c5ee251f0e8cbc1dbc20ca3",
+    "id": "e075954cf30472dfe33cbd4a71fcb19e",
     "categorie": "Beursnieuws",
-    "titel": "Deutsche Bank verhoogt koersdoel RELX",
-    "link": "https://www.beurs.nl/Nieuws/888187/Deutsche-Bank-verhoogt-koersdoel-RELX.aspx",
-    "intro": "Deutsche Bank heeft het koersdoel voor de Britse notering van RELX verhoogd van 31,00 naar 39,60 pond, met behoud van het koopadvies. Dit bleek donderdag uit een sectorrapport van analist Gareth Davies over de vooruitzichten voor Europese mediabedrijven in 2027.",
-    "published_at": "2026-12-10 08:46",
-    "scraped_at": "2026-12-10T11:21:39.147041"
+    "titel": "Europese beurzen sluiten lager",
+    "link": "https://www.beurs.nl/Nieuws/888285/Europese-beurzen-sluiten-lager.aspx",
+    "intro": "De Europese beurzen zijn donderdag lager geëindigd, na Amerikaanse inflatiecijfers die de druk op de Fed niet verlichten.",
+    "published_at": "2026-12-10 18:55",
+    "scraped_at": "2026-12-11T04:32:40.146017"
   },
   {
-    "id": "8688ef4e670f76a6c7ef49cfe711e77e",
+    "id": "964c41d20502936d14945ff949810b57",
     "categorie": "Beursnieuws",
-    "titel": "Munich Re geeft voorzichtige winstverwachting",
-    "link": "https://www.beurs.nl/Nieuws/888183/Munich-Re-geeft-voorzichtige-winstverwachting.aspx",
-    "intro": "Munich Re verwacht dat de nettowinst volgend jaar zal dalen, door druk op de resultaten van van schadeherverzekering, terwijl de omzet aanzienlijk zal stijgen. Dat maakte de Duitse herverzekeraar donderdag bekend.",
-    "published_at": "2026-12-10 08:09",
-    "scraped_at": "2026-12-10T11:21:39.147041"
+    "titel": "Nieuwe topman voor AMG",
+    "link": "https://www.beurs.nl/Nieuws/888279/Nieuwe-topman-voor-AMG.aspx",
+    "intro": "AMG Critical Materials krijgt een nieuwe topman. Dit bleek donderdagavond uit een persbericht van het bedrijf met een notering aan het Damrak.",
+    "published_at": "2026-12-10 18:17",
+    "scraped_at": "2026-12-11T04:32:40.146017"
+  },
+  {
+    "id": "0ef502f1f1f5fdb5886b2cf7e5d02484",
+    "categorie": "Beursnieuws",
+    "titel": "AEX eindigt in mineurstemming",
+    "link": "https://www.beurs.nl/Nieuws/888276/AEX-eindigt-in-mineurstemming.aspx",
+    "intro": "De Amsterdamse beurs is donderdag in het rood gesloten, na de havikachtige toon van de Federal Reserve bij het rentebesluit van woensdag en een weinig verrassend inflatiecijfer uit de Verenigde Staten te hebben verwerkt.",
+    "published_at": "2026-12-10 17:57",
+    "scraped_at": "2026-12-11T04:32:40.146017"
+  },
+  {
+    "id": "c89d40c10060ab192310022ce9025039",
+    "categorie": "Beursnieuws",
+    "titel": "IBM rekent binnen 10 jaar op 30 miljard dollar aan quantumomzet",
+    "link": "https://www.beurs.nl/Nieuws/888269/IBM-rekent-binnen-10-jaar-op-30-miljard-dollar-aan-quantumomzet.aspx",
+    "intro": "IBM schat dat de jaarlijkse omzet uit quantum binnen een decennium op 30 miljard dollar zal liggen. Dit meldde 'Big Blue' donderdag in een persbericht.",
+    "published_at": "2026-12-10 17:23",
+    "scraped_at": "2026-12-11T04:32:40.146017"
   }
 ]
