@@ -1,92 +1,29 @@
 [
   {
-    "id": "0eb188fe6f8be6fd844fd5e7954d51fa",
+    "id": "42362804c91cdab60a044305b85ecca8",
     "categorie": "Beursnieuws",
-    "titel": "Sif sluit nieuw financieringspakket af",
-    "link": "https://www.beurs.nl/Nieuws/888419/Sif-sluit-nieuw-financieringspakket-af.aspx",
-    "intro": "Sif heeft een nieuw financieringspakket van 70 miljoen euro afgesloten, waarmee het bedrijf tot ten minste medio 2027 gefinancierd is. Dit maakte de producent van funderingen voor windparken op zee vrijdagavond bekend.",
-    "published_at": "2026-12-11 22:23",
-    "scraped_at": "2026-12-11T21:29:54.376258"
+    "titel": "Chippers bepalen sentiment op Damrak met zorgen over Amerikaanse wet",
+    "link": "https://www.beurs.nl/Nieuws/888428/Chippers-bepalen-sentiment-op-Damrak-met-zorgen-over-Amerikaanse-wet.aspx",
+    "intro": "De Amsterdamse beurs wist na de eerste positieve dagen van de decembermaand niet verder te stijgen. Zorgen over Nvidia en AI in het algemeen bleven boven de markt hangen en halfgeleideraandelen hadden het lastig op het Damrak vanwege Amerikaanse wetgeving die met name ASML in de problemen kan brengen.",
+    "published_at": "2026-12-12 11:28",
+    "scraped_at": "2026-12-12T11:31:50.450861"
   },
   {
-    "id": "6973031cff327df927682bf57cf0f83c",
+    "id": "e69e3a9b339a4d3ded2f2974e82a940a",
     "categorie": "Beursnieuws",
-    "titel": "Wall Street sluit negatieve week verdeeld af",
-    "link": "https://www.beurs.nl/Nieuws/888418/Wall-Street-sluit-negatieve-week-verdeeld-af.aspx",
-    "intro": "De Amerikaanse beurzen zijn vrijdag verdeeld gesloten, terwijl beleggers gedurende de handelssessie een deel van de verliezen van donderdag probeerden goed te maken. Die verkoopgolf werd mede aangewakkerd door twijfels over de financiering van de uitrol van kunstmatige intelligentie.",
-    "published_at": "2026-12-11 22:20",
-    "scraped_at": "2026-12-11T21:29:54.376258"
+    "titel": "Video: ABN AMRO waarschuwt voorzichtig te zijn met Europese beleggingen",
+    "link": "https://www.beurs.nl/Nieuws/888427/Video-ABN-AMRO-waarschuwt-voorzichtig-te-zijn-met-Europese-beleggingen.aspx",
+    "intro": "ABN AMRO blijft voor 2027 \"zeer terughoudend\" over Europa. Dit zei beleggingsstrateeg Ralph Wessels van ABN AMRO voor de camera van ABM Financial News.",
+    "published_at": "2026-12-12 11:08",
+    "scraped_at": "2026-12-12T11:31:50.450861"
   },
   {
-    "id": "a18cea1c85995247c087850165a909d1",
+    "id": "7fb663d1c2a06556d714a5d8f2e3ae39",
     "categorie": "Beursnieuws",
-    "titel": "Olieprijzen flink lager gesloten",
-    "link": "https://www.beurs.nl/Nieuws/888413/Olieprijzen-flink-lager-gesloten.aspx",
-    "intro": "De olieprijzen daalden vrijdag flink, doordat politieke ontwikkelingen in de Verenigde Staten en Israël de hoop op de-escalatie van het conflict met Iran aanwakkerden. Dat verminderde de zorgen over het aanbod.",
-    "published_at": "2026-12-11 21:07",
-    "scraped_at": "2026-12-11T21:29:54.376258"
-  },
-  {
-    "id": "171850d381847c056a3214a5dbcba114",
-    "categorie": "Beursnieuws",
-    "titel": "Media: Netflix verwerft rechten op WK voetbal 2030 en 2034",
-    "link": "https://www.beurs.nl/Nieuws/888410/Media-Netflix-verwerft-rechten-op-WK-voetbal-2030-en-2034.aspx",
-    "intro": "Netflix versterkt zijn sportambities met de uitzendrechten voor de volgende twee wereldkampioenschappen voetbal voor mannen, in 2030 en 2034. Dit meldde The Wall Street Journal vrijdag.",
-    "published_at": "2026-12-11 20:54",
-    "scraped_at": "2026-12-11T21:29:54.376258"
-  },
-  {
-    "id": "f120d62c39c41864ae63d1171cfedeac",
-    "categorie": "Beursnieuws",
-    "titel": "Technologie leidt voorzichtig herstel op Wall Street",
-    "link": "https://www.beurs.nl/Nieuws/888402/Technologie-leidt-voorzichtig-herstel-op-Wall-Street.aspx",
-    "intro": "De Amerikaanse beurzen noteerden vrijdag hoger, nu beleggers een deel van de verliezen van donderdag probeerden goed te maken. Die verkoopgolf werd mede aangewakkerd door twijfels over de financiering van de uitrol van kunstmatige intelligentie.",
-    "published_at": "2026-12-11 19:39",
-    "scraped_at": "2026-12-11T21:29:54.376258"
-  },
-  {
-    "id": "5eed75fe34e453e296966e1cb4490f61",
-    "categorie": "Beursnieuws",
-    "titel": "Europese beurzen lager het weekend in",
-    "link": "https://www.beurs.nl/Nieuws/888399/Europese-beurzen-lager-het-weekend-in.aspx",
-    "intro": "De Europese beurzen zijn vrijdag lager gesloten, vooral gedrukt door financiële en olie gerelateerde aandelen. Bovendien sloeg vrijdagochtend het negatieve sentiment over van Wall Street, waar donderdag de zorgen over de financiering van de uitrol van kunstmatige intelligentie toenamen.",
-    "published_at": "2026-12-11 18:45",
-    "scraped_at": "2026-12-11T21:29:54.376258"
-  },
-  {
-    "id": "0cff57daf0dbe6f5686a9726c70b7a42",
-    "categorie": "Beurs vandaag",
-    "titel": "Slotcall: AEX trekt eindsprintje, maar het is niet genoeg",
-    "link": "https://www.beurs.nl/Artikel/888389/Slotcall-AEX-trekt-eindsprintje-maar-het-is-niet-genoeg.aspx",
-    "intro": "AEX levert 0,6% in. Ook weekverlies. Magnum stijgt op overnamegeruchten. Lagere olieprijs zet olie-aandelen onder druk, maar Air France-KLM profiteert.",
-    "published_at": "2026-12-11 18:00",
-    "scraped_at": "2026-12-11T21:29:54.376258"
-  },
-  {
-    "id": "098c6ea1c6d8f36fcd1aa6ababa67583",
-    "categorie": "Beursnieuws",
-    "titel": "Banken en olie-aandelen uit de gratie op roodgekleurd Damrak",
-    "link": "https://www.beurs.nl/Nieuws/888393/Banken-en-olie-aandelen-uit-de-gratie-op-roodgekleurd-Damrak.aspx",
-    "intro": "De Amsterdamse beurs is vrijdag lager geëindigd en verloor ook op weekbasis terrein, maar de index sloot richting het weekend wel boven het dieptepunt van de dag.",
-    "published_at": "2026-12-11 17:55",
-    "scraped_at": "2026-12-11T21:29:54.376258"
-  },
-  {
-    "id": "e7d301c81231a43ed869619083c7278d",
-    "categorie": "Beursnieuws",
-    "titel": "Beursagenda: buitenlandse fondsen",
-    "link": "https://www.beurs.nl/Nieuws/888384/Beursagenda-buitenlandse-fondsen.aspx",
-    "intro": "Hieronder volgen de belangrijkste items op de internationale bedrijfsagenda tot en met maandag 21 december 2026:",
-    "published_at": "2026-12-11 16:32",
-    "scraped_at": "2026-12-11T21:29:54.376258"
-  },
-  {
-    "id": "51f44433e9436c4d3a639b52915164b9",
-    "categorie": "Beursnieuws",
-    "titel": "Beursagenda: macro-economisch",
-    "link": "https://www.beurs.nl/Nieuws/888385/Beursagenda-macro-economisch.aspx",
-    "intro": "Hieronder volgen de belangrijkste items op de macro-economische agenda tot en met maandag 21 december 2026:",
-    "published_at": "2026-12-11 16:32",
-    "scraped_at": "2026-12-11T21:29:54.376258"
+    "titel": "AEX staakt opmars na streng rentebesluit",
+    "link": "https://www.beurs.nl/Nieuws/888425/AEX-staakt-opmars-na-streng-rentebesluit.aspx",
+    "intro": "De Amsterdamse beurs is afgelopen week gedaald, onder meer na een havikachtig rentebesluit van de Federal Reserve. De aanhoudende zorgen over Nvidia en de AI-sector in het algemeen stellen de aandelenmarkten momenteel ook op de proef, waardoor  een eventuele eindejaarsrally voorlopig geen kans krijgt.",
+    "published_at": "2026-12-12 10:38",
+    "scraped_at": "2026-12-12T11:31:50.450861"
   }
 ]
