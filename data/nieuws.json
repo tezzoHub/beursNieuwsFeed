@@ -1,20 +1,92 @@
 [
   {
-    "id": "28108e51fdb6697d23612b3b24c8858f",
+    "id": "9f3509746a0aac99bf9d9433759d00f6",
     "categorie": "Beursnieuws",
-    "titel": "Video: chipaandelen zijn na verkoopgolf weer koopwaardig",
-    "link": "https://www.beurs.nl/Nieuws/888437/Video-chipaandelen-zijn-na-verkoopgolf-weer-koopwaardig.aspx",
-    "intro": "Chipaandelen, vooral in opkomende markten, zijn weer interessant voor beleggers. Dit zei beleggingsstrateeg Peter Vonk van Rabobank op Beursplein 5.",
-    "published_at": "2026-12-13 15:00",
-    "scraped_at": "2026-12-13T18:05:43.819144"
+    "titel": "Van Lanschot Kempen en KBC lanceren aandelenbroker Falcore",
+    "link": "https://www.beurs.nl/Nieuws/888480/Van-Lanschot-Kempen-en-KBC-lanceren-aandelenbroker-Falcore.aspx",
+    "intro": "Van Lanschot Kempen en KBC Securities hebben de samenvoeging van hun specialistische aandelenactiviteiten in de joint venture Falcore afgerond. Dit maakten de twee banken maandagochtend bekend.",
+    "published_at": "2026-12-14 08:39",
+    "scraped_at": "2026-12-14T08:03:21.016384"
   },
   {
-    "id": "7a91e001047dd16e5c188dbd5708eb45",
+    "id": "50ccb121121179ea6c565d931ed0f658",
     "categorie": "Beursnieuws",
-    "titel": "Laatste drukke beursweek voor Kerstmis",
-    "link": "https://www.beurs.nl/Nieuws/888435/Laatste-drukke-beursweek-voor-Kerstmis.aspx",
-    "intro": "Komende week is de laatste drukke week voor de kerstperiode start. Nadat de Federal Reserve de rente afgelopen woensdag verhoogde, zijn komende donderdag de Europese Centrale Bank en Bank of England aan zet.",
-    "published_at": "2026-12-13 14:04",
-    "scraped_at": "2026-12-13T18:05:43.819144"
+    "titel": "Aegon benoemt Edward Spehar als nieuwe CFO",
+    "link": "https://www.beurs.nl/Nieuws/888478/Aegon-benoemt-Edward-Spehar-als-nieuwe-CFO.aspx",
+    "intro": "Aegon heeft Edward Spehar benoemd als opvolger van chief financial officer Duncan Russell per maart 2027. Dit maakte de verzekeraar maandagochtend bekend.",
+    "published_at": "2026-12-14 08:26",
+    "scraped_at": "2026-12-14T08:03:21.016384"
+  },
+  {
+    "id": "f71385d009e8ff23d876ca78c720d80a",
+    "categorie": "Beursnieuws",
+    "titel": "Envipco levert emballageautomaten aan Co-op",
+    "link": "https://www.beurs.nl/Nieuws/888477/Envipco-levert-emballageautomaten-aan-Co-op.aspx",
+    "intro": "Envipco heeft een definitief leveringscontract getekend met de Britse supermarktketen Co-op Group. Dit maakte het recyclingbedrijf uit Amersfoort maandagochtend voorbeurs bekend.",
+    "published_at": "2026-12-14 08:23",
+    "scraped_at": "2026-12-14T08:03:21.016384"
+  },
+  {
+    "id": "f1e46a4d8239225cc8f4a5a72a22222c",
+    "categorie": "Voorbeurs",
+    "titel": "Voorbeurs: zorgen over AI, ASML, rente en Iran drukken beursstemming",
+    "link": "https://www.beurs.nl/Artikel/888465/Voorbeurs-zorgen-over-AI-ASML-rente-en-Iran-drukken-beursstemming.aspx",
+    "intro": "Openingsindicatie: +0,1%. Zorgen hangen nog altijd boven de markt, onder andere om Amerikaanse exportbeperkingen die ASML treffen, onrust in Iran en renteverhogingen. Vanavond cijfert Oracle.",
+    "published_at": "2026-12-14 08:20",
+    "scraped_at": "2026-12-14T08:03:21.016384"
+  },
+  {
+    "id": "33a785dcb94e7c858b7bc2424b7a56be",
+    "categorie": "Beursnieuws",
+    "titel": "Vivoryon haalt 7 miljoen euro op",
+    "link": "https://www.beurs.nl/Nieuws/888474/Vivoryon-haalt-7-miljoen-euro-op.aspx",
+    "intro": "Vivoryon Therapeutics heeft overeenkomsten gesloten voor een onderhandse plaatsing van nieuwe gewone aandelen, die een bruto-opbrengst van ongeveer 7,0 miljoen euro oplevert. Dat maakte het Duits-Nederlandse biotechbedrijf maandagochtend bekend.",
+    "published_at": "2026-12-14 08:06",
+    "scraped_at": "2026-12-14T08:03:21.016384"
+  },
+  {
+    "id": "46379d64b4d935ef6e56e76d8818dc1f",
+    "categorie": "Beursnieuws",
+    "titel": "Terughoudende start AEX voorzien",
+    "link": "https://www.beurs.nl/Nieuws/888475/Terughoudende-start-AEX-voorzien.aspx",
+    "intro": "De Amsterdamse beurs gaat maandag naar verwachting een min of meer vlakke opening tegemoet, ondanks een herstel van techaandelen op de Aziatische beurzen.",
+    "published_at": "2026-12-14 08:06",
+    "scraped_at": "2026-12-14T08:03:21.016384"
+  },
+  {
+    "id": "5724e976d6478d5b1165a3310b053a26",
+    "categorie": "Beursnieuws",
+    "titel": "TINC verkoopt Nederlands windmolenpark Kroningswind",
+    "link": "https://www.beurs.nl/Nieuws/888469/TINC-verkoopt-Nederlands-windmolenpark-Kroningswind.aspx",
+    "intro": "TINC heeft zijn belang in het Nederlandse windmolenpark Kroningswind voor 59,5 miljoen euro verkocht aan Energy Solutions Group. Dit maakte de Belgische investeerder in infrastructuur maandagochtend bekend.",
+    "published_at": "2026-12-14 07:54",
+    "scraped_at": "2026-12-14T08:03:21.016384"
+  },
+  {
+    "id": "e55e4b6bdd345624dd33c64101df4329",
+    "categorie": "Beursnieuws",
+    "titel": "Arcadis wint drie opdrachten Deutsche Bahn",
+    "link": "https://www.beurs.nl/Nieuws/888464/Arcadis-wint-drie-opdrachten-Deutsche-Bahn.aspx",
+    "intro": "Arcadis heeft contracten gesloten met Deutsche Bahn voor een omzet van ongeveer 10 miljoen euro voor de modernisering van het spoorknooppunt Bamberg. Dat maakte het ingenieursbureau maandag bekend.",
+    "published_at": "2026-12-14 07:39",
+    "scraped_at": "2026-12-14T08:03:21.016384"
+  },
+  {
+    "id": "84fb4f40c6feb2ce8fa523c65ddfd57e",
+    "categorie": "Beursnieuws",
+    "titel": "Lakefront Biotherapeutics presenteert positieve studiedata met gamgertamig",
+    "link": "https://www.beurs.nl/Nieuws/888460/Lakefront-Biotherapeutics-presenteert-positieve-studiedata-met-gamgertamig.aspx",
+    "intro": "Lakefront Biotherapeutics presenteert bijgewerkte gegevens over gamgertamig op het 2026 American Society of Hematology Meeting",
+    "published_at": "2026-12-14 07:22",
+    "scraped_at": "2026-12-14T08:03:21.016384"
+  },
+  {
+    "id": "dc881358f674dba791d2cb42ab535a7f",
+    "categorie": "Beursnieuws",
+    "titel": "Aziatische beurzen hoger dankzij herstel chipaandelen",
+    "link": "https://www.beurs.nl/Nieuws/888459/Aziatische-beurzen-hoger-dankzij-herstel-chipaandelen.aspx",
+    "intro": "De Aziatische beurzen noteerden maandagochtend overwegend hoger, aangevoerd door technologie- en halfgeleideraandelen, nadat Wall Street vrijdag enig herstel liet zien na de forse verkoopdruk eerder in de week.",
+    "published_at": "2026-12-14 07:12",
+    "scraped_at": "2026-12-14T08:03:21.016384"
   }
 ]
