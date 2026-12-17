@@ -1,12 +1,30 @@
 [
   {
+    "id": "100596e60bfe94298870ecf4007f0e48",
+    "categorie": "Beursnieuws",
+    "titel": "Winst Lennar fors gedaald",
+    "link": "https://www.beurs.nl/Nieuws/888918/Winst-Lennar-fors-gedaald.aspx",
+    "intro": "Lennar heeft in het vierde kwartaal van zijn gebroken boekjaar een flink lagere winst geboekt, door een verder verslechterende Amerikaanse woningmarkt. Dit bleek woensdag nabeurs uit cijfers van de Amerikaanse huizenbouwer.",
+    "published_at": "2026-12-16 22:47",
+    "scraped_at": "2026-12-17T01:56:21.085198"
+  },
+  {
+    "id": "cdf5e3c076bf3ff0d791c7a3fd9c4a53",
+    "categorie": "Beursnieuws",
+    "titel": "Beursupdate: AEX op Wall Street",
+    "link": "https://www.beurs.nl/Nieuws/888917/Beursupdate-AEX-op-Wall-Street.aspx",
+    "intro": "Op Wall Street zijn woensdag zes van de acht AEX-bedrijven hoger gesloten ten opzichte van het slot in Amsterdam.",
+    "published_at": "2026-12-16 22:36",
+    "scraped_at": "2026-12-17T01:56:21.085198"
+  },
+  {
     "id": "6ccfcc4250284510d97352fc7baa7a0b",
     "categorie": "Beursnieuws",
     "titel": "Wall Street hoger gesloten door herstel technologie",
     "link": "https://www.beurs.nl/Nieuws/888916/Wall-Street-hoger-gesloten-door-herstel-technologie.aspx",
     "intro": "De Amerikaanse beurzen zijn woensdag hoger gesloten. Technologieaandelen hielpen de indices in hun poging te voorkomen dat ze 2026 met verlies afsluiten. Beleggers kijken daarnaast al vooruit naar de grote kwartaalexpiratie in de VS op vrijdag. Volgens schattingen gaat het om ongeveer 7.700 miljard dollar.",
     "published_at": "2026-12-16 22:27",
-    "scraped_at": "2026-12-16T21:32:18.192408"
+    "scraped_at": "2026-12-17T01:56:21.085198"
   },
   {
     "id": "cc23bf1a151b1a4a3fd095b3d09695d1",
@@ -15,7 +33,7 @@
     "link": "https://www.beurs.nl/Nieuws/888915/Olieprijzen-hoger-gesloten-door-aanvallen-op-tankers.aspx",
     "intro": "De olieprijzen zijn woensdag hoger gesloten, ondersteund door een onverwachte daling van de Amerikaanse voorraden ruwe olie en recente aanvallen op tankers in de Perzische Golf.",
     "published_at": "2026-12-16 21:08",
-    "scraped_at": "2026-12-16T21:32:18.192408"
+    "scraped_at": "2026-12-17T01:56:21.085198"
   },
   {
     "id": "ee6a6d7385a476bb6e4ff33ff22d5d86",
@@ -24,7 +42,7 @@
     "link": "https://www.beurs.nl/Nieuws/888914/Media-Principal-Financial-ziet-AI-sporen-in-cyberaanval.aspx",
     "intro": "Principal Financial Group ziet aanwijzingen dat kunstmatige intelligentie betrokken was bij de cyberaanval die leidde tot een storing van ongeveer 12 dagen. Dit meldde CNBC woensdag op basis van een interview met topvrouw Deanna Strable van de Amerikaanse pensioenaanbieder.",
     "published_at": "2026-12-16 20:34",
-    "scraped_at": "2026-12-16T21:32:18.192408"
+    "scraped_at": "2026-12-17T01:56:21.085198"
   },
   {
     "id": "82b9db52351a38d736c6ad8aec496310",
@@ -33,7 +51,7 @@
     "link": "https://www.beurs.nl/Nieuws/888913/Herstel-op-Wall-Street.aspx",
     "intro": "De Amerikaanse beurzen noteerden woensdag in het groen. Met hulp van technologieaandelen proberen de indices te voorkomen dat ze 2026 met verlies afsluiten. Beleggers kijken daarnaast al vooruit naar de grote kwartaalexpiratie in de VS op vrijdag. Volgens schattingen gaat het om ongeveer 7.700 miljard dollar.",
     "published_at": "2026-12-16 20:27",
-    "scraped_at": "2026-12-16T21:32:18.192408"
+    "scraped_at": "2026-12-17T01:56:21.085198"
   },
   {
     "id": "fff368529d6b8450787d2e8bfe174f89",
@@ -42,7 +60,7 @@
     "link": "https://www.beurs.nl/Nieuws/888912/Magnum-Ice-vergroot-Indiase-blootstelling.aspx",
     "intro": "Magnum Ice heeft dochterbedrijf Kwality Wall's een controlerend belang zien nemen in SKKY Desserts Private, de eigenaar van Go Zero. Dit maakte de Nederlandse ijsmaker woensdagavond bekend zonder financiële details te noemen.",
     "published_at": "2026-12-16 19:40",
-    "scraped_at": "2026-12-16T21:32:18.192408"
+    "scraped_at": "2026-12-17T01:56:21.085198"
   },
   {
     "id": "0972b18050ae2a503b3f83ee5cb1f7d0",
@@ -51,7 +69,7 @@
     "link": "https://www.beurs.nl/Nieuws/888911/Intrinsieke-waarde-Value8-gedaald.aspx",
     "intro": "De intrinsieke waarde van Value is in de eerste elf maanden van dit jaar gedaald. Dit bleek woensdag uit een persbericht van de investeringsmaatschappij.",
     "published_at": "2026-12-16 19:33",
-    "scraped_at": "2026-12-16T21:32:18.192408"
+    "scraped_at": "2026-12-17T01:56:21.085198"
   },
   {
     "id": "51d313661473dbf73139c779f6c5797e",
@@ -60,7 +78,7 @@
     "link": "https://www.beurs.nl/Nieuws/888910/CVC-wordt-mede-investeerder-in-Zweedse-foliemaker-Trioworld.aspx",
     "intro": "CVC Secondary Partners stapt samen met Adams Street Partners en Ardian in bij de Zweedse folieproducent Trioworld, naast huidige eigenaar Altor. Dit maakten de partijen woensdag bekend.",
     "published_at": "2026-12-16 19:13",
-    "scraped_at": "2026-12-16T21:32:18.192408"
+    "scraped_at": "2026-12-17T01:56:21.085198"
   },
   {
     "id": "d43100fd68fae3e2f1c1397790a7d1e7",
@@ -69,24 +87,6 @@
     "link": "https://www.beurs.nl/Nieuws/888909/Europese-beurzen-opnieuw-lager-gesloten.aspx",
     "intro": "De Europese beurzen zijn woensdag opnieuw lager gesloten. Beleggers wachten vooral op de rentebesluiten van de Europese Centrale Bank en de Bank of England op donderdag. Daarnaast kijken zij al vooruit naar de grote kwartaalexpiratie in de VS op vrijdag. Volgens schattingen gaat het om ongeveer 7.700 miljard dollar.",
     "published_at": "2026-12-16 19:08",
-    "scraped_at": "2026-12-16T21:32:18.192408"
-  },
-  {
-    "id": "11bc8d2819afee0f442ebeb187724d08",
-    "categorie": "Beursnieuws",
-    "titel": "AEX sluit licht lager ondanks winst ASML",
-    "link": "https://www.beurs.nl/Nieuws/888900/AEX-sluit-licht-lager-ondanks-winst-ASML.aspx",
-    "intro": "De Amsterdamse beurs is woensdag licht lager gesloten, ondanks een koerswinst voor ASML en licht herstel op Wall Street na de verliezen van dinsdagavond. De euro daalde en de olieprijs steeg.",
-    "published_at": "2026-12-16 18:08",
-    "scraped_at": "2026-12-16T21:32:18.192408"
-  },
-  {
-    "id": "57b30be38ddb36997dee947855a665e2",
-    "categorie": "Beursnieuws",
-    "titel": "Bloomberg: Anthropic wil $17 miljard lenen voor Nvidia-chips",
-    "link": "https://www.beurs.nl/Nieuws/888894/Bloomberg-Anthropic-wil-17-miljard-lenen-voor-Nvidia-chips.aspx",
-    "intro": "Anthropic is in gesprek met Goldman Sachs, Apollo Global Management en Blackstone over een lening ter waarde van 17 miljard dollar om chips bij Nvidia te kunnen aanschaffen. Dit schreef Bloomberg woensdagmiddag op basis van bronnen.",
-    "published_at": "2026-12-16 17:45",
-    "scraped_at": "2026-12-16T21:32:18.192408"
+    "scraped_at": "2026-12-17T01:56:21.085198"
   }
 ]
