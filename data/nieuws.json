@@ -1,92 +1,92 @@
 [
   {
+    "id": "ffb7040e7aeedf1ca518717aea6f8a1d",
+    "categorie": "Beursnieuws",
+    "titel": "Wall Street flink hoger onder aanvoering van chipaandelen",
+    "link": "https://www.beurs.nl/Nieuws/889108/Wall-Street-flink-hoger-onder-aanvoering-van-chipaandelen.aspx",
+    "intro": "De Amerikaanse beurzen stonden donderdag flink in het groen, waarbij chipaandelen de stijging aanvoerden en terwijl minister van Handel Howard Lutnick in Washington getuigde over exportcontroles, in het bijzonder die op Nvidia.",
+    "published_at": "2026-12-17 19:59",
+    "scraped_at": "2026-12-17T19:49:51.153087"
+  },
+  {
+    "id": "85bd74917a59ac374657f705d5023668",
+    "categorie": "Beursnieuws",
+    "titel": "Europese beurzen sluiten hoger na rentebesluiten",
+    "link": "https://www.beurs.nl/Nieuws/889102/Europese-beurzen-sluiten-hoger-na-rentebesluiten.aspx",
+    "intro": "De Europese beurzen zijn donderdag hoger gesloten, nadat de Europese Centrale Bank de rente conform verwachting met 25 basispunten had verhoogd en de Bank of England de rente toch niet verhoogde, hoewel de markt daar over het algemeen wel op rekende.",
+    "published_at": "2026-12-17 18:55",
+    "scraped_at": "2026-12-17T19:49:51.153087"
+  },
+  {
+    "id": "fccb18444fbc1e33cc380fb1b5f31fb9",
+    "categorie": "Beursnieuws",
+    "titel": "Aandeel Nvidia 10 procent hoger",
+    "link": "https://www.beurs.nl/Nieuws/889092/Aandeel-Nvidia-10-procent-hoger.aspx",
+    "intro": "Het aandeel Nvidia steeg donderdag met meer dan 10 procent, terwijl Howard Lutnick, de Amerikaanse minister van Handel, werd ondervraagd door een groep senatoren op Capitol Hill.",
+    "published_at": "2026-12-17 18:14",
+    "scraped_at": "2026-12-17T19:49:51.153087"
+  },
+  {
+    "id": "9811028890d8d7849bcf6767c907278e",
+    "categorie": "Beursnieuws",
+    "titel": "AI-optimisme zet chippers hoger op groen Damrak",
+    "link": "https://www.beurs.nl/Nieuws/889084/AI-optimisme-zet-chippers-hoger-op-groen-Damrak.aspx",
+    "intro": "De Amsterdamse beurs is donderdag hoger geëindigd, onder aanvoering van de 'chippers', die profiteerden van een verbetering in het sentiment rond AI. De Europese Centrale Bank verhoogde conform de verwachting de rente, terwijl de Bank of England onverwacht besloot het monetaire beleid te handhaven.",
+    "published_at": "2026-12-17 17:56",
+    "scraped_at": "2026-12-17T19:49:51.153087"
+  },
+  {
+    "id": "fac8b64540a0abb8b6c66b12080f5771",
+    "categorie": "Beursnieuws",
+    "titel": "Beursblik: Jefferies verhoogt koersdoel Magnum Ice",
+    "link": "https://www.beurs.nl/Nieuws/889082/Beursblik-Jefferies-verhoogt-koersdoel-Magnum-Ice.aspx",
+    "intro": "Jefferies heeft donderdag het koersdoel voor Magnum Ice verhoogd van 15,70 naar 17,70 euro, terwijl het Houden advies bleef staan. Dit bleek uit een rapport van de zakenbank.",
+    "published_at": "2026-12-17 17:46",
+    "scraped_at": "2026-12-17T19:49:51.153087"
+  },
+  {
+    "id": "5efa8a3a4326cb9dff3a0564fe72b8a7",
+    "categorie": "Beursnieuws",
+    "titel": "Beursagenda: buitenlandse fondsen",
+    "link": "https://www.beurs.nl/Nieuws/889076/Beursagenda-buitenlandse-fondsen.aspx",
+    "intro": "Hieronder volgen de belangrijkste items op de internationale bedrijfsagenda tot en met vrijdag 25 december 2026:",
+    "published_at": "2026-12-17 16:39",
+    "scraped_at": "2026-12-17T19:49:51.153087"
+  },
+  {
+    "id": "0459c7d4fe9b3deac3d90f4983c527d7",
+    "categorie": "Beursnieuws",
+    "titel": "Beursagenda: macro-economisch",
+    "link": "https://www.beurs.nl/Nieuws/889077/Beursagenda-macro-economisch.aspx",
+    "intro": "Hieronder volgen de belangrijkste items op de macro-economische agenda tot en met vrijdag 25 december 2026:",
+    "published_at": "2026-12-17 16:39",
+    "scraped_at": "2026-12-17T19:49:51.153087"
+  },
+  {
+    "id": "6b9d51a052549c90c8638867724d9707",
+    "categorie": "Beursnieuws",
+    "titel": "Beursagenda: Nederlandse bedrijven",
+    "link": "https://www.beurs.nl/Nieuws/889075/Beursagenda-Nederlandse-bedrijven.aspx",
+    "intro": "Hieronder volgen de belangrijkste items op de financiële agenda voor Nederland tot en met vrijdag 25 december 2026:",
+    "published_at": "2026-12-17 16:38",
+    "scraped_at": "2026-12-17T19:49:51.153087"
+  },
+  {
+    "id": "33401a8cb25dc898bf77fa0e624ca429",
+    "categorie": "Beursnieuws",
+    "titel": "Aanstaande woningverkopen VS licht gedaald",
+    "link": "https://www.beurs.nl/Nieuws/889071/Aanstaande-woningverkopen-VS-licht-gedaald.aspx",
+    "intro": "De aanstaande woningverkopen in de Verenigde Staten zijn in november licht gedaald, na ook al een flinke afname in de maand ervoor. Dit bleek donderdag uit cijfers van makelaarsorganisatie NAR.",
+    "published_at": "2026-12-17 16:11",
+    "scraped_at": "2026-12-17T19:49:51.153087"
+  },
+  {
     "id": "188c25beadaf464c2769a10e31db9dce",
     "categorie": "Beursnieuws",
     "titel": "Wall Street in de lift door Nvidia en Anthropic",
     "link": "https://www.beurs.nl/Nieuws/889060/Wall-Street-in-de-lift-door-Nvidia-en-Anthropic.aspx",
     "intro": "De Amerikaanse beurzen gaan donderdag een hogere opening tegemoet, terwijl de koersen van technologie-aandelen blijven opveren na stevige winsten op woensdag.",
     "published_at": "2026-12-17 14:59",
-    "scraped_at": "2026-12-17T15:14:21.472187"
-  },
-  {
-    "id": "3cf822f9d115829d957ca53ae491fd34",
-    "categorie": "Beursnieuws",
-    "titel": "ECB ziet nog steeds sterke doorwerking energieprijzen",
-    "link": "https://www.beurs.nl/Nieuws/889058/ECB-ziet-nog-steeds-sterke-doorwerking-energieprijzen.aspx",
-    "intro": "De Europese Centrale Bank ziet nog steeds sterke doorwerkingseffecten van de hogere energieprijzen en het toekomstige verloop van het monetaire beleid hangt nu in toenemende mate af van de vraag of deze effecten zich al dan niet zullen voordoen. Dit stelde ING donderdag in een eerste reactie op het rentebesluit van de ECB.",
-    "published_at": "2026-12-17 14:52",
-    "scraped_at": "2026-12-17T15:14:21.472187"
-  },
-  {
-    "id": "cade8886179477773f0d3dd72fec5b49",
-    "categorie": "Beursnieuws",
-    "titel": "Update: ECB verhoogt rente opnieuw",
-    "link": "https://www.beurs.nl/Nieuws/888705/Update-ECB-verhoogt-rente-opnieuw.aspx",
-    "intro": "De Europese Centrale Bank heeft de rente donderdag met 25 basispunten verhoogd. Dit bleek vanmiddag uit het rentebesluit van de ECB.",
-    "published_at": "2026-12-17 14:42",
-    "scraped_at": "2026-12-17T15:14:21.472187"
-  },
-  {
-    "id": "48ab073bdc7f2b5bb2e747f62937faae",
-    "categorie": "Beursnieuws",
-    "titel": "Philadelphia Fed index onverwacht gedaald",
-    "link": "https://www.beurs.nl/Nieuws/889057/Philadelphia-Fed-index-onverwacht-gedaald.aspx",
-    "intro": "De index voor de bedrijvigheid in de industrie in de regio rond Philadelphia is in december verder gedaald, terwijl juist een opleving werd voorzien. Dit bleek donderdag uit de zogeheten Philly Fed index.",
-    "published_at": "2026-12-17 14:38",
-    "scraped_at": "2026-12-17T15:14:21.472187"
-  },
-  {
-    "id": "c21bd3d17f77620993d0f1b415d6eebf",
-    "categorie": "Beursnieuws",
-    "titel": "Amerikaanse importprijzen blijven stijgen",
-    "link": "https://www.beurs.nl/Nieuws/889056/Amerikaanse-importprijzen-blijven-stijgen.aspx",
-    "intro": "De Amerikaanse importprijzen zijn in november gestegen, maar wel in een minder hoog tempo dan een maand eerder. Dit bleek donderdag uit cijfers van het Amerikaanse ministerie van Arbeid.",
-    "published_at": "2026-12-17 14:37",
-    "scraped_at": "2026-12-17T15:14:21.472187"
-  },
-  {
-    "id": "78ec326838c8dc0cf986985b4dcac94f",
-    "categorie": "Beursnieuws",
-    "titel": "Sterke daling Amerikaanse bouwvergunningen in november",
-    "link": "https://www.beurs.nl/Nieuws/889055/Sterke-daling-Amerikaanse-bouwvergunningen-in-november.aspx",
-    "intro": "Het aantal afgegeven bouwvergunningen en de in aanbouw genomen woningen in de Verenigde Staten zijn in november sterk gedaald. Dit bleek donderdag uit overheidscijfers.",
-    "published_at": "2026-12-17 14:36",
-    "scraped_at": "2026-12-17T15:14:21.472187"
-  },
-  {
-    "id": "33ad620328bc6e55ad3487d8f1e3e051",
-    "categorie": "Beursnieuws",
-    "titel": "Minder steunaanvragen in de VS",
-    "link": "https://www.beurs.nl/Nieuws/889049/Minder-steunaanvragen-in-de-VS.aspx",
-    "intro": "Het aantal nieuwe aanvragen voor een uitkering in de Verenigde Staten is vorige week gedaald. Dit bleek donderdag uit cijfers van het Amerikaanse ministerie van Arbeid.",
-    "published_at": "2026-12-17 14:34",
-    "scraped_at": "2026-12-17T15:14:21.472187"
-  },
-  {
-    "id": "b55902da6018141f9ce3f5b3f9e70f7a",
-    "categorie": "Beursnieuws",
-    "titel": "ECB verhoogt rente opnieuw",
-    "link": "https://www.beurs.nl/Nieuws/889046/ECB-verhoogt-rente-opnieuw.aspx",
-    "intro": "De Europese Centrale Bank heeft de rente donderdag met 25 basispunten verhoogd. Dit bleek vanmiddag uit het rentebesluit van de ECB.",
-    "published_at": "2026-12-17 14:18",
-    "scraped_at": "2026-12-17T15:14:21.472187"
-  },
-  {
-    "id": "8751aa51faa42779a6df4a2398d0311d",
-    "categorie": "Beursnieuws",
-    "titel": "AFM sluit tijdelijk loket voor belangenmeldingen",
-    "link": "https://www.beurs.nl/Nieuws/889043/AFM-sluit-tijdelijk-loket-voor-belangenmeldingen.aspx",
-    "intro": "De Autoriteit Financiële Markten heeft het loket voor belangenmeldingen en shortposities tijdelijk offline gehaald vanwege een kwetsbaarheid in de software van Microsoft. Dit liet de AFM donderdagmiddag weten.",
-    "published_at": "2026-12-17 13:59",
-    "scraped_at": "2026-12-17T15:14:21.472187"
-  },
-  {
-    "id": "d71ff5168ae2c03d01185f929aba8504",
-    "categorie": "Beursnieuws",
-    "titel": "AEX in de lift door herstel techsector",
-    "link": "https://www.beurs.nl/Nieuws/889042/AEX-in-de-lift-door-herstel-techsector.aspx",
-    "intro": "De Amsterdamse beurs noteerde donderdagmiddag hoger, aangevoerd door de chipaandelen, na een krachtig herstel van techaandelen op Wall Street woensdagavond.",
-    "published_at": "2026-12-17 13:58",
-    "scraped_at": "2026-12-17T15:14:21.472187"
+    "scraped_at": "2026-12-17T19:49:51.153087"
   }
 ]
