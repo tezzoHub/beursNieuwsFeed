@@ -1,92 +1,29 @@
 [
   {
-    "id": "c56976c3145606329f101f3349d8e728",
+    "id": "b1a64f1e1345ab5bad7a7dcc50b8be21",
     "categorie": "Beursnieuws",
-    "titel": "Media: Franse begroting voor 2027 aangenomen",
-    "link": "https://www.beurs.nl/Nieuws/889271/Media-Franse-begroting-voor-2027-aangenomen.aspx",
-    "intro": "Het Franse parlement heeft vrijdag een definitieve versie van de begroting voor 2027 aangenomen, na een aantal moties van wantrouwen tegen premier Sébastien Lecornu. Dit meldde persbureau Bloomberg.",
-    "published_at": "2026-12-18 22:35",
-    "scraped_at": "2026-12-19T08:41:18.359505"
+    "titel": "AEX veert op terwijl sentiment rond AI verbetert",
+    "link": "https://www.beurs.nl/Nieuws/889282/AEX-veert-op-terwijl-sentiment-rond-AI-verbetert.aspx",
+    "intro": "De Amsterdamse beurs is afgelopen week gestegen, nadat het sentiment rond AI verbeterde.",
+    "published_at": "2026-12-19 11:38",
+    "scraped_at": "2026-12-19T14:44:08.280117"
   },
   {
-    "id": "8358a50bc050d39d747dae823490ae4d",
+    "id": "2a9a84dc27816bc48c78c6dfda1e8da6",
     "categorie": "Beursnieuws",
-    "titel": "Beursupdate: AEX op Wall Street",
-    "link": "https://www.beurs.nl/Nieuws/889270/Beursupdate-AEX-op-Wall-Street.aspx",
-    "intro": "Op Wall Street zijn vrijdag zes van de acht AEX-bedrijven lager gesloten ten opzichte van het slot in Amsterdam.",
-    "published_at": "2026-12-18 22:14",
-    "scraped_at": "2026-12-19T08:41:18.359505"
+    "titel": "Beursvideo: Bonds are back",
+    "link": "https://www.beurs.nl/Nieuws/889281/Beursvideo-Bonds-are-back.aspx",
+    "intro": "De obligatiemarkten hebben een moeilijk jaar achter de rug, maar 2027 belooft verbetering. Dit zei beleggingsstrateeg Vincent Juvyns van ING voor de camera van ABM Financial News bij Euronext Brussel.",
+    "published_at": "2026-12-19 11:27",
+    "scraped_at": "2026-12-19T14:44:08.280117"
   },
   {
-    "id": "37723e8879eca11f546c61c4aae3e2d2",
-    "categorie": "Beursnieuws",
-    "titel": "Herstel Wall Street zet door",
-    "link": "https://www.beurs.nl/Nieuws/889269/Herstel-Wall-Street-zet-door.aspx",
-    "intro": "De Amerikaanse beurzen zijn vrijdag verder gestegen en gaven zo het recente herstel een vervolg.",
-    "published_at": "2026-12-18 22:11",
-    "scraped_at": "2026-12-19T08:41:18.359505"
-  },
-  {
-    "id": "70b10cb3c9059b928a09b4939363b606",
-    "categorie": "Beursnieuws",
-    "titel": "Olieprijzen stijgen flink op weekbasis",
-    "link": "https://www.beurs.nl/Nieuws/889268/Olieprijzen-stijgen-flink-op-weekbasis.aspx",
-    "intro": "De olieprijzen zijn vrijdag gestabiliseerd, maar stegen op weekbasis flink. De settlement van West Texas Intermediate was 81,25 dollar, waarmee een vat 0,3 procent goedkoper werd dan donderdag. Een vat Brent kostte op het slot vrijdag 90,02 dollar en dat was 0,4 procent meer dan een dag eerder.",
-    "published_at": "2026-12-18 21:20",
-    "scraped_at": "2026-12-19T08:41:18.359505"
-  },
-  {
-    "id": "c26fd3093c45fb75e30f4eebec802af2",
-    "categorie": "Beursnieuws",
-    "titel": "Beyond Meat keldert na ontslag oprichter",
-    "link": "https://www.beurs.nl/Nieuws/889267/Beyond-Meat-keldert-na-ontslag-oprichter.aspx",
-    "intro": "Beyond Meat heeft oprichter Ethan Brown ontslagen als president en CEO. Dit meldde de in moeilijkheden verkerende producent van vleesvervangers vrijdag, waarop het aandeel met zo'n 15 procent kelderde.",
-    "published_at": "2026-12-18 21:11",
-    "scraped_at": "2026-12-19T08:41:18.359505"
-  },
-  {
-    "id": "73d2d3eb184cb492eb79b936e46595b5",
-    "categorie": "Beursnieuws",
-    "titel": "CVC heeft interesse in beveiligingsbedrijf Verisure",
-    "link": "https://www.beurs.nl/Nieuws/889264/CVC-heeft-interesse-in-beveiligingsbedrijf-Verisure.aspx",
-    "intro": "CVC Capital Partners zou interesse hebben in de overname van het Zweedse beveiligingsbedrijf Verisure. Dit meldde Verisure vrijdag.",
-    "published_at": "2026-12-18 20:07",
-    "scraped_at": "2026-12-19T08:41:18.359505"
-  },
-  {
-    "id": "4ca87d5198652085b30aa3032cf99b9f",
-    "categorie": "Beursnieuws",
-    "titel": "Wall Street negeert tegenvaller Micron",
-    "link": "https://www.beurs.nl/Nieuws/889263/Wall-Street-negeert-tegenvaller-Micron.aspx",
-    "intro": "De Amerikaanse beurzen noteerden vrijdag opnieuw hoger, ondanks een tegenvaller bij Micron, zodat het herstel op Wall Street een vervolg kreeg. Op weekbasis gaan de indices er flink op vooruit.",
-    "published_at": "2026-12-18 19:47",
-    "scraped_at": "2026-12-19T08:41:18.359505"
-  },
-  {
-    "id": "8b494409963a2a319f8c15092afc1319",
-    "categorie": "Beursnieuws",
-    "titel": "Europese beurzen hoger het weekend in",
-    "link": "https://www.beurs.nl/Nieuws/889261/Europese-beurzen-hoger-het-weekend-in.aspx",
-    "intro": "De Europese beurzen zijn vrijdag hoger geëindigd, terwijl halfgeleideraandelen opnieuw in trek waren.",
-    "published_at": "2026-12-18 18:39",
-    "scraped_at": "2026-12-19T08:41:18.359505"
-  },
-  {
-    "id": "c6d920353321393627ed02d86798588a",
-    "categorie": "Beursnieuws",
-    "titel": "Theon en Safran richten joint venture op",
-    "link": "https://www.beurs.nl/Nieuws/889260/Theon-en-Safran-richten-joint-venture-op.aspx",
-    "intro": "Theon International en Safran Electronics  Defense hebben een joint venture opgericht voor de ontwikkeling en productie van elektro-optische en infrarood gimbals voor drones, landvoertuigen en marineschepen. Dit maakte Theon vrijdag bekend.",
-    "published_at": "2026-12-18 18:35",
-    "scraped_at": "2026-12-19T08:41:18.359505"
-  },
-  {
-    "id": "f9674a767efd8d686fd421e35d02c810",
-    "categorie": "Beursnieuws",
-    "titel": "MTU Aero Engines overweegt bod op Melrose",
-    "link": "https://www.beurs.nl/Nieuws/889256/MTU-Aero-Engines-overweegt-bod-op-Melrose.aspx",
-    "intro": "MTU Aero Engines onderzoekt een bod op zijn Britse sectorgenoot Melrose Industries. Dit bevestigde de Duitse vliegtuigmotorenfabrikant vrijdag, na een eerdere mededeling van Melrose.",
-    "published_at": "2026-12-18 18:15",
-    "scraped_at": "2026-12-19T08:41:18.359505"
+    "id": "8d74957d89d037027a6bff9a80bb946a",
+    "categorie": "",
+    "titel": "Vooruitblik: vuurwerk met Anthropic in deze kerstweek",
+    "link": "https://www.iex.nl/artikel/889223/Vooruitblik-vuurwerk-met-Anthropic-in-deze-kerstweek.aspx",
+    "intro": "",
+    "published_at": "2026-12-19 10:00",
+    "scraped_at": "2026-12-19T14:44:08.280117"
   }
 ]
