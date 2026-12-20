@@ -1,29 +1,11 @@
 [
   {
-    "id": "b1a64f1e1345ab5bad7a7dcc50b8be21",
+    "id": "ef459752e2c142378b178701a60dcd5b",
     "categorie": "Beursnieuws",
-    "titel": "AEX veert op terwijl sentiment rond AI verbetert",
-    "link": "https://www.beurs.nl/Nieuws/889282/AEX-veert-op-terwijl-sentiment-rond-AI-verbetert.aspx",
-    "intro": "De Amsterdamse beurs is afgelopen week gestegen, nadat het sentiment rond AI verbeterde.",
-    "published_at": "2026-12-19 11:38",
-    "scraped_at": "2026-12-20T05:43:31.872585"
-  },
-  {
-    "id": "2a9a84dc27816bc48c78c6dfda1e8da6",
-    "categorie": "Beursnieuws",
-    "titel": "Beursvideo: Bonds are back",
-    "link": "https://www.beurs.nl/Nieuws/889281/Beursvideo-Bonds-are-back.aspx",
-    "intro": "De obligatiemarkten hebben een moeilijk jaar achter de rug, maar 2027 belooft verbetering. Dit zei beleggingsstrateeg Vincent Juvyns van ING voor de camera van ABM Financial News bij Euronext Brussel.",
-    "published_at": "2026-12-19 11:27",
-    "scraped_at": "2026-12-20T05:43:31.872585"
-  },
-  {
-    "id": "8d74957d89d037027a6bff9a80bb946a",
-    "categorie": "",
-    "titel": "Vooruitblik: vuurwerk met Anthropic in deze kerstweek",
-    "link": "https://www.iex.nl/artikel/889223/Vooruitblik-vuurwerk-met-Anthropic-in-deze-kerstweek.aspx",
-    "intro": "",
-    "published_at": "2026-12-19 10:00",
-    "scraped_at": "2026-12-20T05:43:31.872585"
+    "titel": "Chippers op Damrak profiteren van hernieuwd AI-optimisme",
+    "link": "https://www.beurs.nl/Nieuws/889285/Chippers-op-Damrak-profiteren-van-hernieuwd-AI-optimisme.aspx",
+    "intro": "De Amsterdamse beurs wist afgelopen week te stijgen, waarbij de 'chippers' goede zaken deden, nadat het sentiment rond AI en de techsector opklaarde, onder meer geholpen door de beter dan verwachte kwartaalcijfers van Oracle en de aangekondigde uitbreiding van de samenwerking tussen Apple en Micron Technology. Daarnaast presenteerden Samsung Electronics en TSMC plannen voor grote uitbreidingen in het Amerikaanse Texas.",
+    "published_at": "2026-12-20 09:16",
+    "scraped_at": "2026-12-20T11:13:56.998348"
   }
 ]
