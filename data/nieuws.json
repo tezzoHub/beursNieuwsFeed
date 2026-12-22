@@ -1,12 +1,84 @@
 [
   {
+    "id": "ff159644386b80de1168ed000f7a8279",
+    "categorie": "Beursnieuws",
+    "titel": "Beursupdate: AEX op Wall Street",
+    "link": "https://www.beurs.nl/Nieuws/889567/Beursupdate-AEX-op-Wall-Street.aspx",
+    "intro": "Op Wall Street zijn dinsdag vier van de acht AEX-bedrijven hoger gesloten ten opzichte van het slot in Amsterdam en vier lager, waardoor de index uitkwam rond de slotstand op het Damrak.",
+    "published_at": "2026-12-22 22:19",
+    "scraped_at": "2026-12-22T21:35:43.430384"
+  },
+  {
+    "id": "e9ff8c5a332d5c2acc54aca62899d98e",
+    "categorie": "Beursnieuws",
+    "titel": "Chippers zetten Wall Street onder druk",
+    "link": "https://www.beurs.nl/Nieuws/889566/Chippers-zetten-Wall-Street-onder-druk.aspx",
+    "intro": "De Amerikaanse beurzen zijn dinsdag lager geëindigd, terwijl halfgeleideraandelen onderuit gingen nadat het Congres in Washington een omstreden chipwet aannam.",
+    "published_at": "2026-12-22 22:13",
+    "scraped_at": "2026-12-22T21:35:43.430384"
+  },
+  {
+    "id": "6faeea6f8eba296bf464de7c7c0fe166",
+    "categorie": "Beursnieuws",
+    "titel": "Olieprijzen lopen hard op",
+    "link": "https://www.beurs.nl/Nieuws/889564/Olieprijzen-lopen-hard-op.aspx",
+    "intro": "De olieprijzen zijn dinsdag hard gestegen, nu de escalerende aanvallen van Iran en zijn bondgenoten op energie-installaties en de commerciële scheepvaart de export uit het Midden-Oosten in gevaar brengen.",
+    "published_at": "2026-12-22 20:58",
+    "scraped_at": "2026-12-22T21:35:43.430384"
+  },
+  {
+    "id": "cf1ba9a182252f5442c67cff317cea0f",
+    "categorie": "Beursnieuws",
+    "titel": "Wall Street op verlies",
+    "link": "https://www.beurs.nl/Nieuws/889563/Wall-Street-op-verlies.aspx",
+    "intro": "De Amerikaanse beurzen noteerden dinsdag lager, terwijl halfgeleideraandelen onderuit gingen nadat het Congres in Washington een omstreden chipwet aannam.",
+    "published_at": "2026-12-22 19:51",
+    "scraped_at": "2026-12-22T21:35:43.430384"
+  },
+  {
+    "id": "b7e55b82014b712bd633ed6c5048045e",
+    "categorie": "Beursnieuws",
+    "titel": "S&P verlaagt kredietrating Nvidia",
+    "link": "https://www.beurs.nl/Nieuws/889560/SP-verlaagt-kredietrating-Nvidia.aspx",
+    "intro": "SP Global Ratings heeft de kredietrating van Nvidia dinsdag met één stap verlaagd naar AA-, met een negatieve outlook. Dit bleek uit een persbericht van de Amerikaanse kredietwaardigheidsbeoordelaar.",
+    "published_at": "2026-12-22 18:56",
+    "scraped_at": "2026-12-22T21:35:43.430384"
+  },
+  {
+    "id": "dd1711de2a8aa6a6bc2ba7626d78afaa",
+    "categorie": "Beursnieuws",
+    "titel": "Europese beurzen sluiten hoger dankzij oliebedrijven",
+    "link": "https://www.beurs.nl/Nieuws/889558/Europese-beurzen-sluiten-hoger-dankzij-oliebedrijven.aspx",
+    "intro": "De Europese beurzen zijn dinsdag hoger geëindigd, met steun van de oliebedrijven, verzekeraars en de autofabrikanten, terwijl halfgeleideraandelen onder druk stonden nadat in de VS een omstreden chipwet werd aangenomen.",
+    "published_at": "2026-12-22 18:37",
+    "scraped_at": "2026-12-22T21:35:43.430384"
+  },
+  {
+    "id": "b73cbbf2e0acdd4f7ae49b9aa9ed9ebc",
+    "categorie": "Beursnieuws",
+    "titel": "Eurocommercial doet Belgische overname",
+    "link": "https://www.beurs.nl/Nieuws/889557/Eurocommercial-doet-Belgische-overname.aspx",
+    "intro": "Eurocommercial Properties heeft een overname en een desinvestering gedaan, terwijl er ook een lening werd verlengd. Dit maakte het vastgoedbedrijf dinsdagavond bekend.",
+    "published_at": "2026-12-22 18:13",
+    "scraped_at": "2026-12-22T21:35:43.430384"
+  },
+  {
+    "id": "6538f8fb343aa15ab9b1dde0cdaef41d",
+    "categorie": "Beursnieuws",
+    "titel": "Shell compenseert koersval chippers in groene AEX",
+    "link": "https://www.beurs.nl/Nieuws/889552/Shell-compenseert-koersval-chippers-in-groene-AEX.aspx",
+    "intro": "De Amsterdamse beurs is dinsdag hoger geëindigd met steun van Shell en de databedrijven, terwijl halfgeleideraandelen onderuit gingen nadat het Amerikaanse Congres in Washington een omstreden chipwet aannam.",
+    "published_at": "2026-12-22 17:47",
+    "scraped_at": "2026-12-22T21:35:43.430384"
+  },
+  {
     "id": "3c54bbec1cbd2af803b70cb3adad31a2",
     "categorie": "Beursnieuws",
     "titel": "Beursagenda: Nederlandse bedrijven",
     "link": "https://www.beurs.nl/Nieuws/889546/Beursagenda-Nederlandse-bedrijven.aspx",
     "intro": "Hieronder volgen de belangrijkste items op de financiële agenda voor Nederland tot en met woensdag 30 december 2026:",
     "published_at": "2026-12-22 16:37",
-    "scraped_at": "2026-12-22T16:14:22.737367"
+    "scraped_at": "2026-12-22T21:35:43.430384"
   },
   {
     "id": "c23992181b324c7d15e784b13abf4570",
@@ -15,78 +87,6 @@
     "link": "https://www.beurs.nl/Nieuws/889547/Beursagenda-buitenlandse-fondsen.aspx",
     "intro": "Hieronder volgen de belangrijkste items op de internationale bedrijfsagenda tot en met woensdag 30 december 2026:",
     "published_at": "2026-12-22 16:37",
-    "scraped_at": "2026-12-22T16:14:22.737367"
-  },
-  {
-    "id": "d9c885cade429cdfc2825e6bbb48a317",
-    "categorie": "Beursnieuws",
-    "titel": "Beursagenda: macro-economisch",
-    "link": "https://www.beurs.nl/Nieuws/889548/Beursagenda-macro-economisch.aspx",
-    "intro": "Hieronder volgen de belangrijkste items op de macro-economische agenda tot en met woensdag 30 december 2026:",
-    "published_at": "2026-12-22 16:37",
-    "scraped_at": "2026-12-22T16:14:22.737367"
-  },
-  {
-    "id": "3781e8847d2a59d5f69ae4594a54f245",
-    "categorie": "Beursnieuws",
-    "titel": "Amerikaanse consument heeft minder vertrouwen",
-    "link": "https://www.beurs.nl/Nieuws/889544/Amerikaanse-consument-heeft-minder-vertrouwen.aspx",
-    "intro": "Het vertrouwen van Amerikaanse consumenten in de economie is in december afgenomen. Dit bleek dinsdag uit cijfers van The Conference Board.",
-    "published_at": "2026-12-22 16:18",
-    "scraped_at": "2026-12-22T16:14:22.737367"
-  },
-  {
-    "id": "8a18d0f60bace18b798dfb279c36f9e7",
-    "categorie": "Beursnieuws",
-    "titel": "Wall Street op weg naar lagere opening",
-    "link": "https://www.beurs.nl/Nieuws/889535/Wall-Street-op-weg-naar-lagere-opening.aspx",
-    "intro": "De Amerikaanse beurzen gaan dinsdag een lagere opening tegemoet. Vooral de techzware Nasdaq zal onder druk komen te staan, nadat ook het Amerikaanse Huis van Afgevaardigden maandagavond instemde met de MATCH Act. Deze wet legt beperkingen op aan de export van geavanceerde AI-chips en -apparatuur.",
-    "published_at": "2026-12-22 15:03",
-    "scraped_at": "2026-12-22T16:14:22.737367"
-  },
-  {
-    "id": "05700b62176d00cbd51428ed7d39e51e",
-    "categorie": "Beursnieuws",
-    "titel": "Von der Leyen ziet nog ruimte voor aanpassing MATCH Act",
-    "link": "https://www.beurs.nl/Nieuws/889531/Von-der-Leyen-ziet-nog-ruimte-voor-aanpassing-MATCH-Act.aspx",
-    "intro": "Voorzitter Ursula von der Leyen van de Europese Commissie betreurt dat het Amerikaanse Congres de MATCH Act heeft goedgekeurd, maar ziet nog kansen om de wet aan te passen voor deze van kracht wordt. Dit bleek dinsdag uit een reactie van de commissievoorzitter en een persverklaring van de Commissie.",
-    "published_at": "2026-12-22 14:55",
-    "scraped_at": "2026-12-22T16:14:22.737367"
-  },
-  {
-    "id": "44a004a8fad5babd0b285bc6d89078e8",
-    "categorie": "Beursnieuws",
-    "titel": "Shell verkoopt belang in Silicon Ranch",
-    "link": "https://www.beurs.nl/Nieuws/889529/Shell-verkoopt-belang-in-Silicon-Ranch.aspx",
-    "intro": "Shell heeft een akkoord bereikt over de verkoop van Silicon Ranch aan Apollo voor bijna 1,5 miljard dollar. Dit maakte de energiereus dinsdagmiddag bekend.",
-    "published_at": "2026-12-22 14:30",
-    "scraped_at": "2026-12-22T16:14:22.737367"
-  },
-  {
-    "id": "128b894b6df9a729efbc432653f5e9c0",
-    "categorie": "Beursnieuws",
-    "titel": "Dubbele vangst cruciaal voor plannen SpaceX",
-    "link": "https://www.beurs.nl/Nieuws/889523/Dubbele-vangst-cruciaal-voor-plannen-SpaceX.aspx",
-    "intro": "SpaceX probeert dinsdag als eerste bedrijf in één missie zowel de bovenste als de onderste trap van een raket op te vangen. Voor beleggers is dat meer dan een technisch hoogstandje: herbruikbare raketten zijn de basis onder de groeiplannen van het ruimtevaartbedrijf.",
-    "published_at": "2026-12-22 14:09",
-    "scraped_at": "2026-12-22T16:14:22.737367"
-  },
-  {
-    "id": "0406037358e1c32416d5b7ee4ca28fb0",
-    "categorie": "Beursnieuws",
-    "titel": "Shell trekt de kar terwijl chippers wegzakken",
-    "link": "https://www.beurs.nl/Nieuws/889522/Shell-trekt-de-kar-terwijl-chippers-wegzakken.aspx",
-    "intro": "De Amsterdamse beurs stond dinsdagmiddag op winst, ondanks de koersdruk voor de chippers.",
-    "published_at": "2026-12-22 13:58",
-    "scraped_at": "2026-12-22T16:14:22.737367"
-  },
-  {
-    "id": "24ed2bca7e00be23f3d17b4eac0f521f",
-    "categorie": "Beursnieuws",
-    "titel": "Futures Wall Street wijzen op lagere opening",
-    "link": "https://www.beurs.nl/Nieuws/889520/Futures-Wall-Street-wijzen-op-lagere-opening.aspx",
-    "intro": "De Amerikaanse beurzen gaan dinsdag een lagere opening tegemoet. Vooral de techzware Nasdaq zal onder druk komen te staan, nadat ook het Amerikaanse Huis van Afgevaardigden maandagavond instemde met de MATCH Act. Deze wet legt beperkingen op aan de export van geavanceerde AI-chips en -apparatuur.",
-    "published_at": "2026-12-22 13:25",
-    "scraped_at": "2026-12-22T16:14:22.737367"
+    "scraped_at": "2026-12-22T21:35:43.430384"
   }
 ]
