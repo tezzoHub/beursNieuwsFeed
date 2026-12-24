@@ -1,12 +1,39 @@
 [
   {
+    "id": "f37f75c3063c76ab433dd684c0c5aa20",
+    "categorie": "Beursnieuws",
+    "titel": "Update: Wall Street sluit hoger met zicht op kerstrally",
+    "link": "https://www.beurs.nl/Nieuws/889701/Update-Wall-Street-sluit-hoger-met-zicht-op-kerstrally.aspx",
+    "intro": "De Amerikaanse beurzen zijn woensdag met winst gesloten na cijfers waaruit bleek dat de kerninflatie was toegenomen. Chipbedrijven herstelden, maar dat herstel bleef over het brede front zwak. Nvidia en AI-gigant Anthropic waren in trek.",
+    "published_at": "2026-12-23 22:57",
+    "scraped_at": "2026-12-24T01:14:09.066639"
+  },
+  {
+    "id": "5c629158bf6c45fa22ca91ebd4ede8d7",
+    "categorie": "Beursnieuws",
+    "titel": "Beursupdate: AEX op Wall Street",
+    "link": "https://www.beurs.nl/Nieuws/889700/Beursupdate-AEX-op-Wall-Street.aspx",
+    "intro": "Op Wall Street zijn woensdag vijf van de acht AEX-bedrijven hoger gesloten ten opzichte van het slot in Amsterdam.",
+    "published_at": "2026-12-23 22:30",
+    "scraped_at": "2026-12-24T01:14:09.066639"
+  },
+  {
+    "id": "5fdf7f8379132616c41e727db3180bc0",
+    "categorie": "Beursnieuws",
+    "titel": "Wall Street sluit hoger met zicht op kerstrally",
+    "link": "https://www.beurs.nl/Nieuws/889699/Wall-Street-sluit-hoger-met-zicht-op-kerstrally.aspx",
+    "intro": "De Amerikaanse beurzen zijn woensdag met winst gesloten na cijfers waaruit bleek dat de kerninflatie was toegenomen. Chipbedrijven herstelden, maar dat herstel bleef over het brede front zwak. Nvidia en AI-gigant Anthropic waren in trek.",
+    "published_at": "2026-12-23 22:12",
+    "scraped_at": "2026-12-24T01:14:09.066639"
+  },
+  {
     "id": "d71f5c684352ee1c57829a61edeeb687",
     "categorie": "Beursnieuws",
     "titel": "Olieprijzen flink gedaald",
     "link": "https://www.beurs.nl/Nieuws/889698/Olieprijzen-flink-gedaald.aspx",
     "intro": "De olieprijzen zijn woensdag flink gedaald en maakten daarmee een groot deel van de winst van de vorige handelssessie ongedaan. Dit gebeurde nadat president Donald Trump had gezegd dat er geen plannen zijn voor een op handen zijnde militaire actie tegen Iran, ondanks de aanhoudende dreigingen voor energietransporten vanuit het Midden-Oosten.",
     "published_at": "2026-12-23 21:01",
-    "scraped_at": "2026-12-23T20:55:42.132474"
+    "scraped_at": "2026-12-24T01:14:09.066639"
   },
   {
     "id": "1bfbde9a9877ed5905f8699bdd69e4f7",
@@ -15,7 +42,7 @@
     "link": "https://www.beurs.nl/Nieuws/879242/Avantium-stelt-commerciele-leveringen-fabriek-Delfzijl-uit.aspx",
     "intro": "Avantium gaat de eerdere doelstelling om nog voor het einde van 2026 de eerste commerciële partijen FDCA te leveren niet halen. Dat maakte het chemie bedrijf woensdagavond bekend in een update over de opstart van de nieuwe fabriek in Delfzijl.",
     "published_at": "2026-12-23 20:33",
-    "scraped_at": "2026-12-23T20:55:42.132474"
+    "scraped_at": "2026-12-24T01:14:09.066639"
   },
   {
     "id": "001a52c9c1bfbf1220696a5d4fdfcd57",
@@ -24,7 +51,7 @@
     "link": "https://www.beurs.nl/Nieuws/889696/Wall-Street-in-de-plus-ondanks-hogere-kerninflatie.aspx",
     "intro": "De Amerikaanse beurzen stonden woensdag op winst na cijfers waaruit bleek dat de kerninflatie is toegenomen. Chipaandelen hadden het vandaag over de gehele linie zwaar op de beurs en leken per saldo af te stevenen op een nieuwe verliesdag.",
     "published_at": "2026-12-23 20:10",
-    "scraped_at": "2026-12-23T20:55:42.132474"
+    "scraped_at": "2026-12-24T01:14:09.066639"
   },
   {
     "id": "44e805cd531ef9188a686cceed63f4cf",
@@ -33,7 +60,7 @@
     "link": "https://www.beurs.nl/Nieuws/889691/Europese-beurzen-sluiten-kalme-handelsdag-met-winst-af.aspx",
     "intro": "De Europese aandelenmarkten zijn woensdag met winst gesloten na een kalme handelsdag richting de feestdagen. In een dunne handel verwerkten beleggers diverse macro-economische cijfers, met de Amerikaanse PCE-inflatie als belangrijkste graadmeter.",
     "published_at": "2026-12-23 18:57",
-    "scraped_at": "2026-12-23T20:55:42.132474"
+    "scraped_at": "2026-12-24T01:14:09.066639"
   },
   {
     "id": "2aa860db2e60b2a1615a49a411a8ab97",
@@ -42,7 +69,7 @@
     "link": "https://www.beurs.nl/Nieuws/889688/Vivoryon-wil-twee-nieuwe-bestuurders-benoemen.aspx",
     "intro": "Vivoryon Therapeutics houdt op donderdag 4 februari 2027 een buitengewone algemene vergadering van aandeelhouders, waar twee nieuwe niet-uitvoerende bestuurders worden voorgedragen. Dit maakte het biotechbedrijf woensdag bekend.",
     "published_at": "2026-12-23 18:35",
-    "scraped_at": "2026-12-23T20:55:42.132474"
+    "scraped_at": "2026-12-24T01:14:09.066639"
   },
   {
     "id": "50ca8079b44bd168a0a56d913f80f653",
@@ -51,7 +78,7 @@
     "link": "https://www.beurs.nl/Nieuws/889685/Productie-Ruconest-Pharming-blijft-stilliggen.aspx",
     "intro": "Pharming heeft de productie van Ruconest, zijn middel tegen erfelijk angio-oedeem, nog altijd stilgelegd. Dit maakte het biotechbedrijf woensdag bekend in een update over de productie en de levering van het middel in de Verenigde Staten.",
     "published_at": "2026-12-23 17:59",
-    "scraped_at": "2026-12-23T20:55:42.132474"
+    "scraped_at": "2026-12-24T01:14:09.066639"
   },
   {
     "id": "e7f37effe21901a3cd3283a25671dd54",
@@ -60,33 +87,6 @@
     "link": "https://www.beurs.nl/Nieuws/889684/Media-ASML-wil-lobbyen-tegen-Amerikaanse-chipwet.aspx",
     "intro": "ASML wil Amerikaanse wetgevers ervan overtuigen de uitvoeringsmechanismen van de MATCH Act aan te passen, zodat het zijn apparaten die al in China staan, kan beschermen. Dit meldde CNBC woensdag op basis van een ingewijde.",
     "published_at": "2026-12-23 17:58",
-    "scraped_at": "2026-12-23T20:55:42.132474"
-  },
-  {
-    "id": "73799dd30f2715da00f4cead1c404dd6",
-    "categorie": "Beursnieuws",
-    "titel": "AEX zet rally richting kerst voort",
-    "link": "https://www.beurs.nl/Nieuws/889682/AEX-zet-rally-richting-kerst-voort.aspx",
-    "intro": "De Amsterdamse beurs is woensdag hoger gesloten, in een rustige handel in aanloop naar de kerstdagen. Beleggers kregen wel een reeks macro-economische data te verwerken, waaronder de belangrijke PCE-inflatiedata uit de Verenigde Staten.",
-    "published_at": "2026-12-23 17:53",
-    "scraped_at": "2026-12-23T20:55:42.132474"
-  },
-  {
-    "id": "4a6189a82b90d3315b1ebb56aba725cd",
-    "categorie": "Beurs vandaag",
-    "titel": "Feestdagen: op deze dagen zijn de belangrijkste beurzen gesloten",
-    "link": "https://www.beurs.nl/Artikel/889676/Feestdagen-op-deze-dagen-zijn-de-belangrijkste-beurzen-gesloten.aspx",
-    "intro": "1 januari is de enige dag in het jaar dat alle beurzen in de wereld gesloten zijn. Tijdens de kerstdagen loopt het uiteen: er zijn ook beurzen waar het business as usual is.",
-    "published_at": "2026-12-23 16:50",
-    "scraped_at": "2026-12-23T20:55:42.132474"
-  },
-  {
-    "id": "d8bbb730e7d53cd9eafb7e9c5d146b88",
-    "categorie": "Beursnieuws",
-    "titel": "Amerikaanse olievoorraden stijgen",
-    "link": "https://www.beurs.nl/Nieuws/889677/Amerikaanse-olievoorraden-stijgen.aspx",
-    "intro": "De voorraden ruwe olie in de Verenigde Staten zijn afgelopen week na de daling van vorige week gestegen, terwijl ook de voorraden benzine en destillaten verder toenamen. Dit bleek woensdag uit cijfers van het Amerikaanse energieagentschap EIA.",
-    "published_at": "2026-12-23 16:42",
-    "scraped_at": "2026-12-23T20:55:42.132474"
+    "scraped_at": "2026-12-24T01:14:09.066639"
   }
 ]
