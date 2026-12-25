@@ -1,92 +1,11 @@
 [
   {
-    "id": "65a8b5591c43b11653a48f212f793bd1",
-    "categorie": "Beursnieuws",
-    "titel": "Olieprijzen gestegen op weekbasis ondanks daling afgelopen dagen",
-    "link": "https://www.beurs.nl/Nieuws/889781/Olieprijzen-gestegen-op-weekbasis-ondanks-daling-afgelopen-dagen.aspx",
-    "intro": "De olieprijzen zijn donderdag verder gedaald doordat de zorgen over een escalatie van de vijandelijkheden in het Midden-Oosten afnamen en een onverwachte stijging van de Amerikaanse voorraden ruwe olie op het sentiment bleef drukken. Maar op weekbasis zijn ze juist gestegen.",
-    "published_at": "2026-12-24 20:22",
-    "scraped_at": "2026-12-25T07:28:28.087281"
-  },
-  {
-    "id": "6647c4c04d83d516f0c1f165423a9859",
-    "categorie": "Beursnieuws",
-    "titel": "Media: Trump gaat MATCH Act toch tekenen",
-    "link": "https://www.beurs.nl/Nieuws/889780/Media-Trump-gaat-MATCH-Act-toch-tekenen.aspx",
-    "intro": "De Amerikaanse president Donald Trump gaat de MATCH Act toch ondertekenen. Eerder twijfelde hij daar nog over, nadat het Amerikaanse Congres voor de nieuwe wet had gestemd. Dit meldde NBC News donderdagavond op basis van een telefoongesprek met de president.",
-    "published_at": "2026-12-24 19:54",
-    "scraped_at": "2026-12-25T07:28:28.087281"
-  },
-  {
-    "id": "1ee6f81aaa64ffbdcb848f969f809c5d",
-    "categorie": "Beursnieuws",
-    "titel": "Wall Street sluit in het groen na kalme handelsdag",
-    "link": "https://www.beurs.nl/Nieuws/889778/Wall-Street-sluit-in-het-groen-na-kalme-handelsdag.aspx",
-    "intro": "De Amerikaanse beurzen zijn donderdag in het groen gesloten na een overwegend rustige handelssessie. De verlenging van het Amerikaans-Chinese  tech- en handelsbestand zorgde voor optimisme. De aankondiging kwam op een moment van oplopende spanningen tussen de landen over chips voor kunstmatige intelligentie.",
-    "published_at": "2026-12-24 19:20",
-    "scraped_at": "2026-12-25T07:28:28.087281"
-  },
-  {
-    "id": "97697bff3e3483b32044d4f30ad9fe48",
-    "categorie": "Beursnieuws",
-    "titel": "Wall Street op winst na verlenging handelsbestand VS en China",
-    "link": "https://www.beurs.nl/Nieuws/889775/Wall-Street-op-winst-na-verlenging-handelsbestand-VS-en-China.aspx",
-    "intro": "De Amerikaanse beurzen stonden donderdag in het groen tijdens een overwegend rustige handelssessie, nadat de VS en China overeenkwamen hun tech- en handelsbestand te verlengen. De aankondiging kwam op een moment van oplopende spanningen tussen de landen over chips voor kunstmatige intelligentie.",
-    "published_at": "2026-12-24 17:29",
-    "scraped_at": "2026-12-25T07:28:28.087281"
-  },
-  {
-    "id": "1fe3426eed4c627e6a075dc98e385ef6",
-    "categorie": "Beursnieuws",
-    "titel": "Beursagenda: buitenlandse fondsen",
-    "link": "https://www.beurs.nl/Nieuws/889772/Beursagenda-buitenlandse-fondsen.aspx",
-    "intro": "Hieronder volgen de belangrijkste items op de internationale bedrijfsagenda tot en met vrijdag 1 januari 2027:",
-    "published_at": "2026-12-24 16:01",
-    "scraped_at": "2026-12-25T07:28:28.087281"
-  },
-  {
-    "id": "08c5ff742d40b2c855227d105ad49a39",
-    "categorie": "Beursnieuws",
-    "titel": "Beursagenda: macro-economisch",
-    "link": "https://www.beurs.nl/Nieuws/889773/Beursagenda-macro-economisch.aspx",
-    "intro": "Hieronder volgen de belangrijkste items op de macro-economische agenda tot en met vrijdag 1 januari 2027:",
-    "published_at": "2026-12-24 16:01",
-    "scraped_at": "2026-12-25T07:28:28.087281"
-  },
-  {
-    "id": "5a61aaccc3cb8fa0e9ad49467039dfe1",
-    "categorie": "Beursnieuws",
-    "titel": "Beursagenda: Nederlandse bedrijven",
-    "link": "https://www.beurs.nl/Nieuws/889771/Beursagenda-Nederlandse-bedrijven.aspx",
-    "intro": "Hieronder volgen de belangrijkste items op de financiële agenda voor Nederland tot en met vrijdag 1 januari 2027:",
-    "published_at": "2026-12-24 16:00",
-    "scraped_at": "2026-12-25T07:28:28.087281"
-  },
-  {
-    "id": "55a69c2d13bd2e67ae75f959d8875806",
-    "categorie": "Beursnieuws",
-    "titel": "Wall Street koerst af op lichtgroene opening in rustige handel",
-    "link": "https://www.beurs.nl/Nieuws/889769/Wall-Street-koerst-af-op-lichtgroene-opening-in-rustige-handel.aspx",
-    "intro": "De Amerikaanse beurzen maken zich donderdag op voor een hogere opening, al blijft het naar verwachting rustig op de beursvloer.",
-    "published_at": "2026-12-24 14:51",
-    "scraped_at": "2026-12-25T07:28:28.087281"
-  },
-  {
-    "id": "17c053b815e8ce1c2289dbce51626493",
-    "categorie": "Beursnieuws",
-    "titel": "Europese beurzen sluiten hoger",
-    "link": "https://www.beurs.nl/Nieuws/889768/Europese-beurzen-sluiten-hoger.aspx",
-    "intro": "De Europese beurzen zijn donderdag hoger gesloten, op de laatste handelsdag voor de kerstdagen. Na een paar positieve beursdagen op rij kregen sommige indices daardoor de hoogste niveaus van het jaar weer in zicht.",
-    "published_at": "2026-12-24 14:45",
-    "scraped_at": "2026-12-25T07:28:28.087281"
-  },
-  {
-    "id": "0bf6e95cf9cb4739898e360e72940f1e",
-    "categorie": "Beursnieuws",
-    "titel": "AEX met winst naar kerstdiner",
-    "link": "https://www.beurs.nl/Nieuws/889765/AEX-met-winst-naar-kerstdiner.aspx",
-    "intro": "De Amsterdamse beurs is donderdag met winst gesloten. Vanwege Kerstavond sloten de Euronext-beurzen al om twee uur.",
-    "published_at": "2026-12-24 14:30",
-    "scraped_at": "2026-12-25T07:28:28.087281"
+    "id": "11450d1462df1af3beeef63d725a3179",
+    "categorie": "IEX",
+    "titel": "Stem op je favoriete AEX-aandeel voor januari",
+    "link": "https://www.beurs.nl/Artikel/889737/Stem-op-je-favoriete-AEX-aandeel-voor-januari.aspx",
+    "intro": "Wat gaat de AEX doen in januari doen? Welk aandeel maakt een vliegende start? En van welk aandeel kun je maar beter afblijven? Doe mee aan een nieuwe meting van het Nationaal Beleggerssentiment!",
+    "published_at": "2026-12-25 09:50",
+    "scraped_at": "2026-12-25T15:15:30.126713"
   }
 ]
