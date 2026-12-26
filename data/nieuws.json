@@ -1,11 +1,20 @@
 [
   {
-    "id": "11450d1462df1af3beeef63d725a3179",
-    "categorie": "IEX",
-    "titel": "Stem op je favoriete AEX-aandeel voor januari",
-    "link": "https://www.beurs.nl/Artikel/889737/Stem-op-je-favoriete-AEX-aandeel-voor-januari.aspx",
-    "intro": "Wat gaat de AEX doen in januari doen? Welk aandeel maakt een vliegende start? En van welk aandeel kun je maar beter afblijven? Doe mee aan een nieuwe meting van het Nationaal Beleggerssentiment!",
-    "published_at": "2026-12-25 09:50",
-    "scraped_at": "2026-12-26T06:46:43.031192"
+    "id": "67d35cca0a66fcb3bc296b3882dc0c87",
+    "categorie": "Beursnieuws",
+    "titel": "China waarschuwt voor ontwrichtingen door Amerikaanse MATCH Act",
+    "link": "https://www.beurs.nl/Nieuws/889792/China-waarschuwt-voor-ontwrichtingen-door-Amerikaanse-MATCH-Act.aspx",
+    "intro": "De Amerikaanse MATCH Act, die de export naar China van AI-chips en geavanceerde apparatuur om chips te maken verder beperkt, zal voor grote ontwrichtingen zorgen. Dit waarschuwde het Chinese ministerie van Handel vrijdag.",
+    "published_at": "2026-12-26 13:03",
+    "scraped_at": "2026-12-26T13:48:39.520501"
+  },
+  {
+    "id": "e1550a8fd7ac9e5ff3531064713929af",
+    "categorie": "Beursnieuws",
+    "titel": "AEX stijgt door in verkorte Kerstweek",
+    "link": "https://www.beurs.nl/Nieuws/889790/AEX-stijgt-door-in-verkorte-Kerstweek.aspx",
+    "intro": "De Amsterdamse beurs is in een verkorte kerstweek verder gestegen, hoewel halfgeleideraandelen het lastig hadden, nadat het Amerikaanse Congres in Washington een omstreden chipwet aannam.",
+    "published_at": "2026-12-26 09:58",
+    "scraped_at": "2026-12-26T13:48:39.520501"
   }
 ]
