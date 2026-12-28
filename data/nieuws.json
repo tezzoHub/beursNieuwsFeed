@@ -1,20 +1,56 @@
 [
   {
-    "id": "67d35cca0a66fcb3bc296b3882dc0c87",
+    "id": "bc56646b585d7f8951f07473d8018984",
     "categorie": "Beursnieuws",
-    "titel": "China waarschuwt voor ontwrichtingen door Amerikaanse MATCH Act",
-    "link": "https://www.beurs.nl/Nieuws/889792/China-waarschuwt-voor-ontwrichtingen-door-Amerikaanse-MATCH-Act.aspx",
-    "intro": "De Amerikaanse MATCH Act, die de export naar China van AI-chips en geavanceerde apparatuur om chips te maken verder beperkt, zal voor grote ontwrichtingen zorgen. Dit waarschuwde het Chinese ministerie van Handel vrijdag.",
-    "published_at": "2026-12-26 13:03",
-    "scraped_at": "2026-12-28T00:04:23.926861"
+    "titel": "Aziatische beurzen openen laatste beursweek lager",
+    "link": "https://www.beurs.nl/Nieuws/889814/Aziatische-beurzen-openen-laatste-beursweek-lager.aspx",
+    "intro": "De Aziatische beurzen noteerden maandag in het rood, nadat de Amerikaanse president Donald Trump had gewaarschuwd voor de gevolgen van de MATCH Act. Trump liet zondag weten dat hij de wet niet zal ondertekenen, maar wel van kracht laat worden.",
+    "published_at": "2026-12-28 07:40",
+    "scraped_at": "2026-12-28T07:04:30.128443"
   },
   {
-    "id": "e1550a8fd7ac9e5ff3531064713929af",
+    "id": "bbc813f6644f9fe9646ae783a95895b7",
     "categorie": "Beursnieuws",
-    "titel": "AEX stijgt door in verkorte Kerstweek",
-    "link": "https://www.beurs.nl/Nieuws/889790/AEX-stijgt-door-in-verkorte-Kerstweek.aspx",
-    "intro": "De Amsterdamse beurs is in een verkorte kerstweek verder gestegen, hoewel halfgeleideraandelen het lastig hadden, nadat het Amerikaanse Congres in Washington een omstreden chipwet aannam.",
-    "published_at": "2026-12-26 09:58",
-    "scraped_at": "2026-12-28T00:04:23.926861"
+    "titel": "TKH verkoopt glasvezeltak",
+    "link": "https://www.beurs.nl/Nieuws/889813/TKH-verkoopt-glasvezeltak.aspx",
+    "intro": "TKH Group heeft een akkoord bereikt met het Italiaanse Prysmian over de verkoop van zijn glasvezelactiviteiten. Dit maakte het bedrijf uit Haaksbergen maandagochtend bekend.",
+    "published_at": "2026-12-28 07:20",
+    "scraped_at": "2026-12-28T07:04:30.128443"
+  },
+  {
+    "id": "f42e7fd1735c1ac8bb467135509dd0a3",
+    "categorie": "Beursnieuws",
+    "titel": "Europese beurzen openen waarschijnlijk lager",
+    "link": "https://www.beurs.nl/Nieuws/889810/Europese-beurzen-openen-waarschijnlijk-lager.aspx",
+    "intro": "De aandelenmarkten in Europa gaan maandag een lagere opening tegemoet. Veel drukte is er in de laatste dagen van dit jaar niet meer te verwachten.",
+    "published_at": "2026-12-28 07:11",
+    "scraped_at": "2026-12-28T07:04:30.128443"
+  },
+  {
+    "id": "fc61b323c23ebea100d9c0c86f1d97b2",
+    "categorie": "Beursnieuws",
+    "titel": "Beursagenda: macro-economisch",
+    "link": "https://www.beurs.nl/Nieuws/889807/Beursagenda-macro-economisch.aspx",
+    "intro": "Hieronder volgen de belangrijkste items op de macro-economische agenda tot en met maandag 4 januari 2027:",
+    "published_at": "2026-12-28 07:01",
+    "scraped_at": "2026-12-28T07:04:30.128443"
+  },
+  {
+    "id": "1da3c6f66ffdf900165f4e356d6d9409",
+    "categorie": "Beursnieuws",
+    "titel": "Beursagenda: buitenlandse fondsen",
+    "link": "https://www.beurs.nl/Nieuws/889806/Beursagenda-buitenlandse-fondsen.aspx",
+    "intro": "Hieronder volgen de belangrijkste items op de internationale bedrijfsagenda tot en met maandag 4 januari 2027:",
+    "published_at": "2026-12-28 06:59",
+    "scraped_at": "2026-12-28T07:04:30.128443"
+  },
+  {
+    "id": "30377aa7eb4681f18ed55cae16d61149",
+    "categorie": "Beursnieuws",
+    "titel": "Beursagenda: Nederlandse bedrijven",
+    "link": "https://www.beurs.nl/Nieuws/889805/Beursagenda-Nederlandse-bedrijven.aspx",
+    "intro": "Hieronder volgen de belangrijkste items op de financiële agenda voor Nederland tot en met maandag 4 januari 2027:",
+    "published_at": "2026-12-28 06:58",
+    "scraped_at": "2026-12-28T07:04:30.128443"
   }
 ]
