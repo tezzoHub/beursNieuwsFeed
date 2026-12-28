@@ -1,56 +1,92 @@
 [
   {
-    "id": "bc56646b585d7f8951f07473d8018984",
+    "id": "1adbe42f5abbdba9192fb3b7b38d24bb",
     "categorie": "Beursnieuws",
-    "titel": "Aziatische beurzen openen laatste beursweek lager",
-    "link": "https://www.beurs.nl/Nieuws/889814/Aziatische-beurzen-openen-laatste-beursweek-lager.aspx",
-    "intro": "De Aziatische beurzen noteerden maandag in het rood, nadat de Amerikaanse president Donald Trump had gewaarschuwd voor de gevolgen van de MATCH Act. Trump liet zondag weten dat hij de wet niet zal ondertekenen, maar wel van kracht laat worden.",
-    "published_at": "2026-12-28 07:40",
-    "scraped_at": "2026-12-28T07:04:30.128443"
+    "titel": "Europese beurzen trekken zich weinig aan van militaire actie",
+    "link": "https://www.beurs.nl/Nieuws/889891/Europese-beurzen-trekken-zich-weinig-aan-van-militaire-actie.aspx",
+    "intro": "De Europese beurzen zijn maandag met winst gesloten na een rustige handelsdag direct na het lange kerstweekend. Beleggers hielden het hoofd koel in reactie op het nieuws dat de Verenigde Staten, op bevel van president Donald Trump, een militaire aanval hadden uitgevoerd.",
+    "published_at": "2026-12-28 18:45",
+    "scraped_at": "2026-12-28T17:58:29.180056"
   },
   {
-    "id": "bbc813f6644f9fe9646ae783a95895b7",
+    "id": "9cc25b96901be93505f129e0f12bf799",
     "categorie": "Beursnieuws",
-    "titel": "TKH verkoopt glasvezeltak",
-    "link": "https://www.beurs.nl/Nieuws/889813/TKH-verkoopt-glasvezeltak.aspx",
-    "intro": "TKH Group heeft een akkoord bereikt met het Italiaanse Prysmian over de verkoop van zijn glasvezelactiviteiten. Dit maakte het bedrijf uit Haaksbergen maandagochtend bekend.",
-    "published_at": "2026-12-28 07:20",
-    "scraped_at": "2026-12-28T07:04:30.128443"
+    "titel": "AEX sluit hoger ondanks geopolitieke spanningen",
+    "link": "https://www.beurs.nl/Nieuws/889882/AEX-sluit-hoger-ondanks-geopolitieke-spanningen.aspx",
+    "intro": "De Amsterdamse beurs is maandag hoger gesloten, ondanks de toegenomen geopolitieke risico's nadat de Amerikanen aanvallen uitvoerden op militaire doelen op Cuba.",
+    "published_at": "2026-12-28 17:59",
+    "scraped_at": "2026-12-28T17:58:29.180056"
   },
   {
-    "id": "f42e7fd1735c1ac8bb467135509dd0a3",
+    "id": "9e1a335f6376bb03c19b8f111f0014a7",
     "categorie": "Beursnieuws",
-    "titel": "Europese beurzen openen waarschijnlijk lager",
-    "link": "https://www.beurs.nl/Nieuws/889810/Europese-beurzen-openen-waarschijnlijk-lager.aspx",
-    "intro": "De aandelenmarkten in Europa gaan maandag een lagere opening tegemoet. Veel drukte is er in de laatste dagen van dit jaar niet meer te verwachten.",
-    "published_at": "2026-12-28 07:11",
-    "scraped_at": "2026-12-28T07:04:30.128443"
+    "titel": "Media: Commerzbank kritisch over commissarissen UniCredit",
+    "link": "https://www.beurs.nl/Nieuws/889874/Media-Commerzbank-kritisch-over-commissarissen-UniCredit.aspx",
+    "intro": "Commerzbank heeft bedenkingen geuit over de nieuwe leden van de raad van commissarissen die zijn voorgedragen door UniCredit, dat momenteel de controle over de Duitse bank overneemt. Dit blijkt uit een artikel dat maandag door Reuters is gepubliceerd.",
+    "published_at": "2026-12-28 16:35",
+    "scraped_at": "2026-12-28T17:58:29.180056"
   },
   {
-    "id": "fc61b323c23ebea100d9c0c86f1d97b2",
-    "categorie": "Beursnieuws",
-    "titel": "Beursagenda: macro-economisch",
-    "link": "https://www.beurs.nl/Nieuws/889807/Beursagenda-macro-economisch.aspx",
-    "intro": "Hieronder volgen de belangrijkste items op de macro-economische agenda tot en met maandag 4 januari 2027:",
-    "published_at": "2026-12-28 07:01",
-    "scraped_at": "2026-12-28T07:04:30.128443"
-  },
-  {
-    "id": "1da3c6f66ffdf900165f4e356d6d9409",
-    "categorie": "Beursnieuws",
-    "titel": "Beursagenda: buitenlandse fondsen",
-    "link": "https://www.beurs.nl/Nieuws/889806/Beursagenda-buitenlandse-fondsen.aspx",
-    "intro": "Hieronder volgen de belangrijkste items op de internationale bedrijfsagenda tot en met maandag 4 januari 2027:",
-    "published_at": "2026-12-28 06:59",
-    "scraped_at": "2026-12-28T07:04:30.128443"
-  },
-  {
-    "id": "30377aa7eb4681f18ed55cae16d61149",
+    "id": "b3231bb98afa867275feef1d0408bd61",
     "categorie": "Beursnieuws",
     "titel": "Beursagenda: Nederlandse bedrijven",
-    "link": "https://www.beurs.nl/Nieuws/889805/Beursagenda-Nederlandse-bedrijven.aspx",
-    "intro": "Hieronder volgen de belangrijkste items op de financiële agenda voor Nederland tot en met maandag 4 januari 2027:",
-    "published_at": "2026-12-28 06:58",
-    "scraped_at": "2026-12-28T07:04:30.128443"
+    "link": "https://www.beurs.nl/Nieuws/889870/Beursagenda-Nederlandse-bedrijven.aspx",
+    "intro": "Hieronder volgen de belangrijkste items op de financiële agenda voor Nederland tot en met dinsdag 5 januari 2027:",
+    "published_at": "2026-12-28 16:14",
+    "scraped_at": "2026-12-28T17:58:29.180056"
+  },
+  {
+    "id": "78dc6d129853fb834037cdf51013147a",
+    "categorie": "Beursnieuws",
+    "titel": "Beursagenda: buitenlandse fondsen",
+    "link": "https://www.beurs.nl/Nieuws/889871/Beursagenda-buitenlandse-fondsen.aspx",
+    "intro": "Hieronder volgen de belangrijkste items op de internationale bedrijfsagenda tot en met dinsdag 5 januari 2027:",
+    "published_at": "2026-12-28 16:14",
+    "scraped_at": "2026-12-28T17:58:29.180056"
+  },
+  {
+    "id": "f476562998a4b40590ffb9f9b0d49189",
+    "categorie": "Beursnieuws",
+    "titel": "Beursagenda: macro-economisch",
+    "link": "https://www.beurs.nl/Nieuws/889872/Beursagenda-macro-economisch.aspx",
+    "intro": "Hieronder volgen de belangrijkste items op de macro-economische agenda tot en met dinsdag 5 januari 2027:",
+    "published_at": "2026-12-28 16:14",
+    "scraped_at": "2026-12-28T17:58:29.180056"
+  },
+  {
+    "id": "99f22744cad70c325b4eef1177972148",
+    "categorie": "Inkomen & Belasting",
+    "titel": "10 geldzaken die je nog voor 1 januari 2027 moet regelen",
+    "link": "https://www.beurs.nl/Artikel/889643/10-geldzaken-die-je-nog-voor-1-januari-2027-moet-regelen.aspx",
+    "intro": "Deze tips kunnen een aanzienlijke besparing opleveren. Bij een paar zaken is wachten tot na de jaarwisseling juist slimmer.",
+    "published_at": "2026-12-28 15:40",
+    "scraped_at": "2026-12-28T17:58:29.180056"
+  },
+  {
+    "id": "c56ec76799fcd3103e2fc355be86db7a",
+    "categorie": "Beursnieuws",
+    "titel": "Beursvideo: AI ook bepalend voor de beurs in 2027",
+    "link": "https://www.beurs.nl/Nieuws/889865/Beursvideo-AI-ook-bepalend-voor-de-beurs-in-2027.aspx",
+    "intro": "AI zal ook in 2027 de bepalende factor worden op de financiële markten. Dit zei beleggingsstrateeg Joost van Leenders van Van Lanschot Kempen voor de camera van ABM Financial News.",
+    "published_at": "2026-12-28 15:31",
+    "scraped_at": "2026-12-28T17:58:29.180056"
+  },
+  {
+    "id": "719171c0925b807f12a3fed0ba3925f7",
+    "categorie": "Beursnieuws",
+    "titel": "Wall Street op weg naar lagere opening",
+    "link": "https://www.beurs.nl/Nieuws/889862/Wall-Street-op-weg-naar-lagere-opening.aspx",
+    "intro": "De Amerikaanse beurzen gaan maandag een lagere opening tegemoet, terwijl cruisemaatschappijen onder druk stonden en defensiebedrijven licht terrein wonnen na een Amerikaanse militaire aanval op Cuba.",
+    "published_at": "2026-12-28 15:04",
+    "scraped_at": "2026-12-28T17:58:29.180056"
+  },
+  {
+    "id": "dbbb22424b0536820eb09ad696dca9b7",
+    "categorie": "Beursnieuws",
+    "titel": "Geen paniek op het Damrak",
+    "link": "https://www.beurs.nl/Nieuws/889858/Geen-paniek-op-het-Damrak.aspx",
+    "intro": "De Amsterdamse beurs noteerde rond twee uur vrijwel onveranderd, ondanks een toename van de geopolitieke risico's.",
+    "published_at": "2026-12-28 14:14",
+    "scraped_at": "2026-12-28T17:58:29.180056"
   }
 ]
