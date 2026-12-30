@@ -1,92 +1,92 @@
 [
   {
-    "id": "5f0ecb6ee461f64db2af824392ffa7f4",
+    "id": "5cce25ba798f1133b16f1717927dbca5",
     "categorie": "Beursnieuws",
-    "titel": "Beursupdate: AEX op Wall Street",
-    "link": "https://www.beurs.nl/Nieuws/889985/Beursupdate-AEX-op-Wall-Street.aspx",
-    "intro": "Op Wall Street zijn dinsdag vijf van de acht AEX-bedrijven hoger gesloten ten opzichte van het slot in Amsterdam.",
-    "published_at": "2026-12-29 22:27",
-    "scraped_at": "2026-12-30T03:03:08.035591"
+    "titel": "Beursvideo: verkies aandelen boven obligaties in 2027",
+    "link": "https://www.beurs.nl/Nieuws/890033/Beursvideo-verkies-aandelen-boven-obligaties-in-2027.aspx",
+    "intro": "\"We gaan 2027 in met een positieve blik op aandelen.\" Dit zei beleggingsstrateeg Joost van Leenders van Van Lanschot Kempen voor de camera van ABM Financial News.",
+    "published_at": "2026-12-30 11:28",
+    "scraped_at": "2026-12-30T10:59:03.991504"
   },
   {
-    "id": "f07ad8dad8dbf13a4d2dc7739cf64b41",
+    "id": "93df20f7755e0bf2fbcd8563ff122c0e",
     "categorie": "Beursnieuws",
-    "titel": "Wall Street sluit lager",
-    "link": "https://www.beurs.nl/Nieuws/889984/Wall-Street-sluit-lager.aspx",
-    "intro": "De Amerikaanse aandelenbeurzen zijn dinsdag lager gesloten, nadat AI-gerelateerde aandelen terrein verloren in rustige handel tussen kerst en nieuwjaar, en de olieprijs daalde.",
-    "published_at": "2026-12-29 22:23",
-    "scraped_at": "2026-12-30T03:03:08.035591"
+    "titel": "Rustige handel op groen Damrak",
+    "link": "https://www.beurs.nl/Nieuws/890030/Rustige-handel-op-groen-Damrak.aspx",
+    "intro": "De Amsterdamse beurs koerste woensdagochtend wat hoger. Rond de klok van elf uur won de AEX 0,3 procent op 1.149,59 punten.",
+    "published_at": "2026-12-30 11:17",
+    "scraped_at": "2026-12-30T10:59:03.991504"
   },
   {
-    "id": "9de722417946b512293ab743a1858c29",
+    "id": "906cf801bbd2f1e7619877e8dbf33123",
     "categorie": "Beursnieuws",
-    "titel": "Wolters Kluwer rondt overname AgileMD af",
-    "link": "https://www.beurs.nl/Nieuws/889983/Wolters-Kluwer-rondt-overname-AgileMD-af.aspx",
-    "intro": "Wolters Kluwer Health heeft de overname afgerond van AgileMD, een bedrijf dat zich bezighoudt met AI-technologie voor de gezondheidszorg. Dat maakte Wolters Kluwer dinsdag bekend.",
-    "published_at": "2026-12-29 22:10",
-    "scraped_at": "2026-12-30T03:03:08.035591"
+    "titel": "Spaanse inflatie daalt",
+    "link": "https://www.beurs.nl/Nieuws/890022/Spaanse-inflatie-daalt.aspx",
+    "intro": "De Spaanse consumentenprijzen zijn in december minder hard gestegen dan in november. Dit bleek woensdag uit voorlopige cijfers van het Spaanse statistiekbureau Ine.",
+    "published_at": "2026-12-30 10:10",
+    "scraped_at": "2026-12-30T10:59:03.991504"
   },
   {
-    "id": "1229a6c7d5ed83a7b3e82f04db8e0218",
-    "categorie": "Beursnieuws",
-    "titel": "Olieprijs daalt",
-    "link": "https://www.beurs.nl/Nieuws/889981/Olieprijs-daalt.aspx",
-    "intro": "De oliefutures zijn dinsdag lager gesloten, een dag nadat Iran diplomatiek overleg met de VS weigerde en na Amerikaanse aanvallen op een Cubaanse militaire basis.",
-    "published_at": "2026-12-29 21:28",
-    "scraped_at": "2026-12-30T03:03:08.035591"
+    "id": "6369bb3e50abfd09317a0e747ec66d48",
+    "categorie": "IEX",
+    "titel": "Heb je al gestemd op je favoriete AEX-aandeel voor januari?",
+    "link": "https://www.beurs.nl/Artikel/889737/Heb-je-al-gestemd-op-je-favoriete-AEX-aandeel-voor-januari.aspx",
+    "intro": "Wat gaat de AEX doen in januari doen? Welk aandeel maakt een vliegende start? En van welk aandeel kun je maar beter afblijven? Doe mee aan een nieuwe meting van het Nationaal Beleggerssentiment!",
+    "published_at": "2026-12-30 09:50",
+    "scraped_at": "2026-12-30T10:59:03.991504"
   },
   {
-    "id": "88a2523caad6208f34f43951f57861a5",
+    "id": "a37486723ea36ef5f40a15f9e57929e3",
     "categorie": "Beursnieuws",
-    "titel": "Wall Street zakt in het rood",
-    "link": "https://www.beurs.nl/Nieuws/889978/Wall-Street-zakt-in-het-rood.aspx",
-    "intro": "De Amerikaanse aandelenbeurzen stonden dinsdagavond lager, nadat met name AI-gerelateerde aandelen terrein verloren tijdens de rustige handel tussen kerst en nieuwjaar.",
-    "published_at": "2026-12-29 20:27",
-    "scraped_at": "2026-12-30T03:03:08.035591"
+    "titel": "SK Hynix bestelt DUV-scanners bij ASML",
+    "link": "https://www.beurs.nl/Nieuws/890020/SK-Hynix-bestelt-DUV-scanners-bij-ASML.aspx",
+    "intro": "SK Hynix heeft voor circa 6,5 miljard euro DUV-scanners bij ASML besteld. Dit bleek uit een melding van de Zuid-Koreaanse fabrikant van geheugenchips bij de beurstoezichthouder.",
+    "published_at": "2026-12-30 09:21",
+    "scraped_at": "2026-12-30T10:59:03.991504"
   },
   {
-    "id": "2490ad74b33e7326717af458bf15c7e6",
+    "id": "fd16511adee9bf9214a293cae19cdae8",
     "categorie": "Beursnieuws",
-    "titel": "Europese beurzen sluiten vlak tot licht hoger",
-    "link": "https://www.beurs.nl/Nieuws/889974/Europese-beurzen-sluiten-vlak-tot-licht-hoger.aspx",
-    "intro": "De Europese beurzen zijn dinsdag vlak tot licht hoger gesloten, na een zeer rustige handelsdag. Er was weinig nieuws om op te handelen en de geopolitieke vrees van maandag na de Amerikaanse aanval op Cuba nam weer af.",
-    "published_at": "2026-12-29 18:48",
-    "scraped_at": "2026-12-30T03:03:08.035591"
+    "titel": "AEX hoger geopend",
+    "link": "https://www.beurs.nl/Nieuws/890015/AEX-hoger-geopend.aspx",
+    "intro": "De Amsterdamse beurs is woensdag licht hoger geopend. Kort na opening van de beurs, koerste de AEX 0,3 procent hoger op 1.149,16 punten.",
+    "published_at": "2026-12-30 09:07",
+    "scraped_at": "2026-12-30T10:59:03.991504"
   },
   {
-    "id": "92b71494313f8a668afb63e7c07b20cc",
+    "id": "d01bbbc23c8e6e641a025f4b764b6e94",
     "categorie": "Beursnieuws",
-    "titel": "Bescheiden winst voor AEX",
-    "link": "https://www.beurs.nl/Nieuws/889970/Bescheiden-winst-voor-AEX.aspx",
-    "intro": "De Amsterdamse beurs is dinsdag met een kleine winst gesloten, nadat de AEX eerder op de dag zijn all-time high aanscherpte.",
-    "published_at": "2026-12-29 17:51",
-    "scraped_at": "2026-12-30T03:03:08.035591"
+    "titel": "'Oracle leent $16 miljard om AI-chips te kopen'",
+    "link": "https://www.beurs.nl/Nieuws/890014/Oracle-leent-16-miljard-om-AI-chips-te-kopen.aspx",
+    "intro": "Oracle mag bijna 16 miljard dollar lenen van Broadcom voor de aanschaf van zogeheten Jalapeño-chips, de AI-chips van OpenAI. Dit meldde The Information dinsdag op basis van ingewijden.",
+    "published_at": "2026-12-30 09:01",
+    "scraped_at": "2026-12-30T10:59:03.991504"
   },
   {
-    "id": "9a9af4fdd331ed0b318854d76421e9ec",
-    "categorie": "Beursnieuws",
-    "titel": "AI-topmannen in februari naar Huis van Afgevaardigden",
-    "link": "https://www.beurs.nl/Nieuws/889969/AI-topmannen-in-februari-naar-Huis-van-Afgevaardigden.aspx",
-    "intro": "De CEO's van Anthropic, Alphabet, Meta Platforms, OpenAI en SpaceX zijn uitgenodigd door de US House Energy and Commerce Committee voor een hoorzitting op 9 februari volgend jaar over regels die de risico's van AI moeten inperken.",
-    "published_at": "2026-12-29 17:44",
-    "scraped_at": "2026-12-30T03:03:08.035591"
+    "id": "7605519e0f1de20702c2b1a194d32723",
+    "categorie": "Beleggen",
+    "titel": "Het ASN Milieu & Waterfonds bestaat 25 jaar",
+    "link": "https://www.ieximpact.nl/artikel/889510/Het-ASN-Milieu-Waterfonds-bestaat-25-jaar.aspx",
+    "intro": "Het ASN Milieu & Waterfonds bestaat 25 jaar en heeft inmiddels ruim €771 miljoen onder beheer. Tijd om de balans op te maken. Hoe heeft het fonds gepresteerd? Wat is de positieve impact? Welke bedrijven zitten er in de portefeuille? Voor wie is het fonds geschikt?",
+    "published_at": "2026-12-30 08:50",
+    "scraped_at": "2026-12-30T10:59:03.991504"
   },
   {
-    "id": "4ca2754ebc3317c5c7e9982d5feecfd1",
+    "id": "cc7deafad9e555af101a8afc27809323",
     "categorie": "Beursnieuws",
-    "titel": "Beursagenda: macro-economisch",
-    "link": "https://www.beurs.nl/Nieuws/889960/Beursagenda-macro-economisch.aspx",
-    "intro": "Hieronder volgen de belangrijkste items op de macro-economische agenda tot en met woensdag 6 januari 2027:",
-    "published_at": "2026-12-29 15:55",
-    "scraped_at": "2026-12-30T03:03:08.035591"
+    "titel": "Applied Materials iets groter in Besi",
+    "link": "https://www.beurs.nl/Nieuws/890011/Applied-Materials-iets-groter-in-Besi.aspx",
+    "intro": "Applied Materials heeft een iets groter belang in BE Semiconductor Industries gemeld. Dit bleek uit een melding in het kader van de Wet op het financieel toezicht, gedateerd op 28 december.",
+    "published_at": "2026-12-30 08:43",
+    "scraped_at": "2026-12-30T10:59:03.991504"
   },
   {
-    "id": "385a3fec89707716bde9f11b3984edc1",
+    "id": "5bd197f23f158e27c1cd408a5072b342",
     "categorie": "Beursnieuws",
-    "titel": "Beursagenda: buitenlandse fondsen",
-    "link": "https://www.beurs.nl/Nieuws/889959/Beursagenda-buitenlandse-fondsen.aspx",
-    "intro": "Hieronder volgen de belangrijkste items op de internationale bedrijfsagenda tot en met woensdag 6 januari 2027:",
-    "published_at": "2026-12-29 15:52",
-    "scraped_at": "2026-12-30T03:03:08.035591"
+    "titel": "Licht hogere opening AEX voorzien",
+    "link": "https://www.beurs.nl/Nieuws/890006/Licht-hogere-opening-AEX-voorzien.aspx",
+    "intro": "De Amsterdamse beurs gaat woensdag een licht hogere opening tegemoet. Futures op de AEX noteren ruim een half uur voor de openingsgong tot 0,1 procent in het groen. Dinsdag eindigde de hoofdgraadmeter nog 0,1 procent hoger op 1.145,75 punten.",
+    "published_at": "2026-12-30 08:08",
+    "scraped_at": "2026-12-30T10:59:03.991504"
   }
 ]
