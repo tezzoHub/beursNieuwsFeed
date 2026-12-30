@@ -1,12 +1,57 @@
 [
   {
+    "id": "f8855ff37591afc6978516de3ff29542",
+    "categorie": "Beursnieuws",
+    "titel": "Beursupdate: AEX op Wall Street",
+    "link": "https://www.beurs.nl/Nieuws/890082/Beursupdate-AEX-op-Wall-Street.aspx",
+    "intro": "Op Wall Street zijn woensdag alle van de acht AEX-bedrijven lager gesloten ten opzichte van het slot in Amsterdam.",
+    "published_at": "2026-12-30 22:26",
+    "scraped_at": "2026-12-30T23:51:59.295907"
+  },
+  {
+    "id": "5e47eaea0078822daa6bfdf5738ea115",
+    "categorie": "Beursnieuws",
+    "titel": "Wall Street sluit in het rood na rentesignaal Fed",
+    "link": "https://www.beurs.nl/Nieuws/890081/Wall-Street-sluit-in-het-rood-na-rentesignaal-Fed.aspx",
+    "intro": "De Amerikaanse aandelenbeurzen zijn woensdag lager gesloten, nadat de notulen van de laatste beleidsvergadering van de Federal Reserve waren vrijgegeven, die een duidelijk signaal afgeven voor meer rentestappen in 2027.",
+    "published_at": "2026-12-30 22:11",
+    "scraped_at": "2026-12-30T23:51:59.295907"
+  },
+  {
+    "id": "0c36f6b492def54d153e5f0c8ec02f4e",
+    "categorie": "Beursnieuws",
+    "titel": "Olieprijzen sluiten lager na grote toename van Amerikaanse voorraden",
+    "link": "https://www.beurs.nl/Nieuws/890076/Olieprijzen-sluiten-lager-na-grote-toename-van-Amerikaanse-voorraden.aspx",
+    "intro": "De olieprijzen zetten hun daling woensdag voort, nadat berichten over een grote toename van de Amerikaanse voorraden ruwe olie de zorgen wegnamen over toenemende aanvallen op de scheepvaart in het Midden-Oosten en nieuwe aanvallen door de Jemenitische Houthi's op de Saoedische energie-infrastructuur.",
+    "published_at": "2026-12-30 21:02",
+    "scraped_at": "2026-12-30T23:51:59.295907"
+  },
+  {
+    "id": "ef914d17fe461985a59c6e02d8cea5d1",
+    "categorie": "Beursnieuws",
+    "titel": "Fed-notulen tonen duidelijk signaal voor meer stappen in 2027",
+    "link": "https://www.beurs.nl/Nieuws/890075/Fed-notulen-tonen-duidelijk-signaal-voor-meer-stappen-in-2027.aspx",
+    "intro": "Bij de vorige rentevergadering van de Federal Reserve was het beleidscomité volledig eensgezind over de stap om de rente te verhogen. Dat bleek uit de notulen die woensdag werden gepubliceerd.",
+    "published_at": "2026-12-30 20:30",
+    "scraped_at": "2026-12-30T23:51:59.295907"
+  },
+  {
+    "id": "efb24a858be06e8ad7270c8fe58d3460",
+    "categorie": "Beursnieuws",
+    "titel": "Wall Street koerst lager in aanloop naar Fed-notulen",
+    "link": "https://www.beurs.nl/Nieuws/890074/Wall-Street-koerst-lager-in-aanloop-naar-Fed-notulen.aspx",
+    "intro": "De Amerikaanse aandelenbeurzen koersten woensdag lager, voorafgaand aan de publicatie van de notulen van de laatste beleidsvergadering van de Federal Reserve. Cyberbeveiligingsaandelen zoals die van Okta en CrowdStrike gingen echter tegen de bredere marktdaling in.",
+    "published_at": "2026-12-30 19:44",
+    "scraped_at": "2026-12-30T23:51:59.295907"
+  },
+  {
     "id": "43208d8debdac2238ccd7acf9eeae544",
     "categorie": "Beursnieuws",
     "titel": "Europese beurzen rijgen winstdagen aaneen",
     "link": "https://www.beurs.nl/Nieuws/890071/Europese-beurzen-rijgen-winstdagen-aaneen.aspx",
     "intro": "De Europese aandelenmarkten zijn woensdag met winst gesloten na een kalme handelssessie richting het einde van het jaar, terwijl beleggers in afwachting waren van de notulen van de Fed later op de dag.",
     "published_at": "2026-12-30 18:47",
-    "scraped_at": "2026-12-30T18:22:19.028955"
+    "scraped_at": "2026-12-30T23:51:59.295907"
   },
   {
     "id": "3efc3a78867edc7aa9165d0be2e200e2",
@@ -15,7 +60,7 @@
     "link": "https://www.beurs.nl/Nieuws/890070/Thierry-Francou-wordt-commissaris-bij-Colt-CZ.aspx",
     "intro": "Colt CZ heeft Thierry Francou gekozen als lid van de raad van commissarissen, in plaats van David Aguilar. Dat maakte de vuurwapenfabrikant uit Praag met in notering in AmsterdaM woensdag bekend.",
     "published_at": "2026-12-30 18:16",
-    "scraped_at": "2026-12-30T18:22:19.028955"
+    "scraped_at": "2026-12-30T23:51:59.295907"
   },
   {
     "id": "c581403de1268fa10ed25e8627974749",
@@ -24,7 +69,7 @@
     "link": "https://www.beurs.nl/Nieuws/890068/NYT-Anthropic-sluit-SpaceX-en-Tesla-af.aspx",
     "intro": "Anthropic heeft medewerkers van SpaceX en Tesla de toegang tot zijn AI-modellen ontzegd, nadat personeel van SpaceX die modellen heimelijk had gebruikt om eigen concurrerende producten te trainen. Dit meldde The New York Times woensdag op basis van ingewijden.",
     "published_at": "2026-12-30 17:55",
-    "scraped_at": "2026-12-30T18:22:19.028955"
+    "scraped_at": "2026-12-30T23:51:59.295907"
   },
   {
     "id": "e2336cd695ea3b6d81121f5246e878df",
@@ -33,7 +78,7 @@
     "link": "https://www.beurs.nl/Nieuws/890065/Damrak-sluit-licht-hoger.aspx",
     "intro": "De Amsterdamse beurs heeft woensdag zijndagwinst grotendeels ingeleverd en is vrijwel vlak gesloten, nadat de AEX eerder op de dag nog een nieuw record neerzette.",
     "published_at": "2026-12-30 17:53",
-    "scraped_at": "2026-12-30T18:22:19.028955"
+    "scraped_at": "2026-12-30T23:51:59.295907"
   },
   {
     "id": "98db88639041bfa11367f7eca0ef9a08",
@@ -42,51 +87,6 @@
     "link": "https://www.beurs.nl/Nieuws/890063/Amerikaanse-olievoorraden-stijgen-fors.aspx",
     "intro": "De voorraden ruwe olie in de Verenigde Staten zijn afgelopen week verder gestegen terwijl de benzinevoorraden licht daalden. Dit bleek woensdag uit cijfers van het Amerikaanse energieagentschap EIA.",
     "published_at": "2026-12-30 16:47",
-    "scraped_at": "2026-12-30T18:22:19.028955"
-  },
-  {
-    "id": "70d84c39df49f7b9252ba1ea22c78bc9",
-    "categorie": "Beursnieuws",
-    "titel": "Inkoopmanagersindex Chicago daalt",
-    "link": "https://www.beurs.nl/Nieuws/890059/Inkoopmanagersindex-Chicago-daalt.aspx",
-    "intro": "De inkoopmanagersindex voor de regio Chicago is in december gedaald. Dit meldde het ISM woensdag.",
-    "published_at": "2026-12-30 15:53",
-    "scraped_at": "2026-12-30T18:22:19.028955"
-  },
-  {
-    "id": "32e9b9f5a3aa343a978bb1a22e9712e7",
-    "categorie": "Beursnieuws",
-    "titel": "Beursagenda: buitenlandse fondsen",
-    "link": "https://www.beurs.nl/Nieuws/890057/Beursagenda-buitenlandse-fondsen.aspx",
-    "intro": "Hieronder volgen de belangrijkste items op de internationale bedrijfsagenda tot en met donderdag 7 januari 2027:",
-    "published_at": "2026-12-30 15:51",
-    "scraped_at": "2026-12-30T18:22:19.028955"
-  },
-  {
-    "id": "f4e46b49d88bc0fde3e9cf23e08a12fd",
-    "categorie": "Beursnieuws",
-    "titel": "Beursagenda: macro-economisch",
-    "link": "https://www.beurs.nl/Nieuws/890054/Beursagenda-macro-economisch.aspx",
-    "intro": "Hieronder volgen de belangrijkste items op de macro-economische agenda tot en met donderdag 7 januari 2027:DONDERDAG 31 DECEMBER 2026",
-    "published_at": "2026-12-30 15:50",
-    "scraped_at": "2026-12-30T18:22:19.028955"
-  },
-  {
-    "id": "5b503c5a85ed2aeb2c3e9b2869728c72",
-    "categorie": "Beursnieuws",
-    "titel": "Beursagenda: Nederlandse bedrijven",
-    "link": "https://www.beurs.nl/Nieuws/890056/Beursagenda-Nederlandse-bedrijven.aspx",
-    "intro": "Hieronder volgen de belangrijkste items op de financiële agenda voor Nederland tot en met donderdag 7 januari 2027:",
-    "published_at": "2026-12-30 15:50",
-    "scraped_at": "2026-12-30T18:22:19.028955"
-  },
-  {
-    "id": "1cd3cdb6aae746b1d29b6a9926a69ce2",
-    "categorie": "Beursnieuws",
-    "titel": "Obligatie: Nederland wil tot 3,5 miljard euro ophalen",
-    "link": "https://www.beurs.nl/Nieuws/890055/Obligatie-Nederland-wil-tot-35-miljard-euro-ophalen.aspx",
-    "intro": "Nederland wil op maandag 4 januari een bedrag tussen twee miljard en drieënhalf miljard euro ophalen met de heropening van een kortlopende lening en een nieuwe lening. Dit meldde het agentschap van het ministerie van Financiën woensdag.",
-    "published_at": "2026-12-30 15:45",
-    "scraped_at": "2026-12-30T18:22:19.028955"
+    "scraped_at": "2026-12-30T23:51:59.295907"
   }
 ]
