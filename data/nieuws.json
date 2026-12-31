@@ -1,92 +1,92 @@
 [
   {
-    "id": "b41f6377f1d14d38bbbede4edf811360",
+    "id": "30ee6974b59f1dba5c45e2747048500b",
     "categorie": "Beursnieuws",
-    "titel": "Sterk jaar voor de AEX",
-    "link": "https://www.beurs.nl/Nieuws/890130/Sterk-jaar-voor-de-AEX.aspx",
-    "intro": "De Amsterdamse beurs heeft 2026 afgesloten op 1.146,85 punten. Daarmee was dit jaar goed voor een stijging van 20,6 procent.",
-    "published_at": "2026-12-31 14:21",
-    "scraped_at": "2026-12-31T13:30:58.992680"
+    "titel": "Beursblik: slecht jaar voor goud en zilver",
+    "link": "https://www.beurs.nl/Nieuws/890153/Beursblik-slecht-jaar-voor-goud-en-zilver.aspx",
+    "intro": "De prijzen voor goud en zilver stegen op de laatste dag van het jaar, maar leverden in 2026 flink in.",
+    "published_at": "2026-12-31 21:17",
+    "scraped_at": "2026-12-31T20:42:40.650144"
   },
   {
-    "id": "4726ab2e86f15cd1514c3cb13d7972de",
+    "id": "08608e4298296fbbb46b8a846d006640",
     "categorie": "Beursnieuws",
-    "titel": "NYT: SpaceX sluit medewerkers af van Anthropic",
-    "link": "https://www.beurs.nl/Nieuws/890128/NYT-SpaceX-sluit-medewerkers-af-van-Anthropic.aspx",
-    "intro": "SpaceX en Tesla hebben vorige maand hun medewerkers afgesloten van AI-model Claude van Anthropic. Dit meldde The New York Times.",
-    "published_at": "2026-12-31 13:25",
-    "scraped_at": "2026-12-31T13:30:58.992680"
+    "titel": "Olieprijzen stijgen hard met Oudjaar terwijl VS nieuwe aanval op Iran overweegt",
+    "link": "https://www.beurs.nl/Nieuws/890152/Olieprijzen-stijgen-hard-met-Oudjaar-terwijl-VS-nieuwe-aanval-op-Iran-overweegt.aspx",
+    "intro": "De olieprijzen zijn op de laatste dag van 2026 fors gestegen, nadat The New York Times berichtte dat de VS overwegen om opnieuw grootschalige militaire aanvallen op Iran uit te voeren.",
+    "published_at": "2026-12-31 21:13",
+    "scraped_at": "2026-12-31T20:42:40.650144"
   },
   {
-    "id": "55900681650c16719c69e0f8b78ef503",
+    "id": "906a0a2fbf8b363ff35d83d72f48c66f",
     "categorie": "Beursnieuws",
-    "titel": "Rode opening verwacht op Wall Street",
-    "link": "https://www.beurs.nl/Nieuws/890126/Rode-opening-verwacht-op-Wall-Street.aspx",
+    "titel": "Social mediabedrijven kunnen Californische wet niet blokkeren",
+    "link": "https://www.beurs.nl/Nieuws/890150/Social-mediabedrijven-kunnen-Californische-wet-niet-blokkeren.aspx",
+    "intro": "Een federale rechter in de VS heeft een verzoek van Meta Platforms, Google en TikTok afgewezen om delen van een Californische wet te blokkeren die sociale mediaplatforms zou verbieden om verslavende functies te tonen aan gebruikers jonger dan 16 jaar.",
+    "published_at": "2026-12-31 20:47",
+    "scraped_at": "2026-12-31T20:42:40.650144"
+  },
+  {
+    "id": "6ae9e3fa240e2d015c3d58ee72ca4c35",
+    "categorie": "Beursnieuws",
+    "titel": "Beursblik: Amerikaanse koperheffingen vergroten wereldwijde aanbodkloof",
+    "link": "https://www.beurs.nl/Nieuws/890149/Beursblik-Amerikaanse-koperheffingen-vergroten-wereldwijde-aanbodkloof.aspx",
+    "intro": "Het besluit van de VS om invoerheffingen op geraffineerd koper in te stellen heeft geleid tot een sterke prijsstijging. Donderdag steeg de koperfuture met meer dan 10 procent.",
+    "published_at": "2026-12-31 19:53",
+    "scraped_at": "2026-12-31T20:42:40.650144"
+  },
+  {
+    "id": "129840b4c67c6f6566d024ca005bb87c",
+    "categorie": "Beursnieuws",
+    "titel": "Rode Oudejaarsavond op Wall Street",
+    "link": "https://www.beurs.nl/Nieuws/890147/Rode-Oudejaarsavond-op-Wall-Street.aspx",
+    "intro": "De Amerikaanse beurzen noteerden donderdag op Oudejaarsavond flink lager.",
+    "published_at": "2026-12-31 18:54",
+    "scraped_at": "2026-12-31T20:42:40.650144"
+  },
+  {
+    "id": "9128a2cb5a107021bed685ecbe807c08",
+    "categorie": "Beursnieuws",
+    "titel": "Beursagenda: macro-economisch",
+    "link": "https://www.beurs.nl/Nieuws/890142/Beursagenda-macro-economisch.aspx",
+    "intro": "Hieronder volgen de belangrijkste items op de macro-economische agenda tot en met maandag 11 januari 2027:",
+    "published_at": "2026-12-31 16:27",
+    "scraped_at": "2026-12-31T20:42:40.650144"
+  },
+  {
+    "id": "0a1a83d623fe28139434b73ae392a833",
+    "categorie": "Beursnieuws",
+    "titel": "Beursagenda: Nederlandse bedrijven",
+    "link": "https://www.beurs.nl/Nieuws/890140/Beursagenda-Nederlandse-bedrijven.aspx",
+    "intro": "Hieronder volgen de belangrijkste items op de financiële agenda voor Nederland tot en met maandag 11 januari 2027:",
+    "published_at": "2026-12-31 16:26",
+    "scraped_at": "2026-12-31T20:42:40.650144"
+  },
+  {
+    "id": "2ffa8941ed2171e1e5d8ea1bdb0ebd96",
+    "categorie": "Beursnieuws",
+    "titel": "Beursagenda: buitenlandse fondsen",
+    "link": "https://www.beurs.nl/Nieuws/890141/Beursagenda-buitenlandse-fondsen.aspx",
+    "intro": "Hieronder volgen de belangrijkste items op de internationale bedrijfsagenda tot en met maandag 11 januari 2027:",
+    "published_at": "2026-12-31 16:26",
+    "scraped_at": "2026-12-31T20:42:40.650144"
+  },
+  {
+    "id": "4e3ba18a1c526bd5a193f4a542ab8236",
+    "categorie": "Beursnieuws",
+    "titel": "Update: Europese beurzen rustig richting uiteinde",
+    "link": "https://www.beurs.nl/Nieuws/890136/Update-Europese-beurzen-rustig-richting-uiteinde.aspx",
+    "intro": "De Europese beurzen zijn donderdag dicht bij huis gebleven, na een rustige sessie op de laatste dag van 2026.",
+    "published_at": "2026-12-31 15:47",
+    "scraped_at": "2026-12-31T20:42:40.650144"
+  },
+  {
+    "id": "5cdfa520c27374727cb0a532424c45d3",
+    "categorie": "Beursnieuws",
+    "titel": "Rode opening op laatste beursdag op Wall Street",
+    "link": "https://www.beurs.nl/Nieuws/890133/Rode-opening-op-laatste-beursdag-op-Wall-Street.aspx",
     "intro": "De Amerikaanse beurzen gaan donderdag, op de laatste dag van 2026, een rode opening tegemoet.",
-    "published_at": "2026-12-31 13:03",
-    "scraped_at": "2026-12-31T13:30:58.992680"
-  },
-  {
-    "id": "206470afd473caf5935bd79ab97ea989",
-    "categorie": "Beursnieuws",
-    "titel": "AEX rustig richting jaarslot",
-    "link": "https://www.beurs.nl/Nieuws/890115/AEX-rustig-richting-jaarslot.aspx",
-    "intro": "De Amsterdamse beurs beweegt donderdag richting een iets lager slot. Op de laatste handelsdag van 2026 sluit de AEX om twee uur, net als enkele andere Euronext-markten, terwijl de deuren in Frankfurt en Milaan de hele dag dicht zijn.",
-    "published_at": "2026-12-31 11:13",
-    "scraped_at": "2026-12-31T13:30:58.992680"
-  },
-  {
-    "id": "f665072bf11dcc30adebc341012ee9a5",
-    "categorie": "Beursnieuws",
-    "titel": "Beursvideo: \"Europese aandelen presteren ondermaats in 2027\"",
-    "link": "https://www.beurs.nl/Nieuws/890113/Beursvideo-Europese-aandelen-presteren-ondermaats-in-2027.aspx",
-    "intro": "Europese aandelen zullen in 2027 ondermaats presteren. Dit is de verwachting van beleggingsstrateeg Vincent Juvyns van ING.",
-    "published_at": "2026-12-31 10:19",
-    "scraped_at": "2026-12-31T13:30:58.992680"
-  },
-  {
-    "id": "9ceaf77f07c53617ce3a4c2b32dce8a8",
-    "categorie": "Must read",
-    "titel": "Must read: Pensioenen in 2027 flink omhoog door nieuw stelsel",
-    "link": "https://www.iex.nl/artikel/889838/Must-read-Pensioenen-in-2027-flink-omhoog-door-nieuw-stelsel.aspx",
-    "intro": "Plus: de grote beurswinnaars en verliezers van 2026, AI-dip biedt herstelkansen, de favoriete aandelen van ChatGPT, cryptodiefstal dit jaar verdrievoudigd, en meer.",
-    "published_at": "2026-12-31 10:00",
-    "scraped_at": "2026-12-31T13:30:58.992680"
-  },
-  {
-    "id": "18199c5505c623a40fa0cc516b38b966",
-    "categorie": "Beursnieuws",
-    "titel": "Alibaba zet eigen AI-chips in voor nieuwe modellen",
-    "link": "https://www.beurs.nl/Nieuws/890110/Alibaba-zet-eigen-AI-chips-in-voor-nieuwe-modellen.aspx",
-    "intro": "Alibaba heeft woensdag Qwen-Audio-4 gelanceerd, waarbij het Chinese techbedrijf gebruik maakte van eigen chips.",
-    "published_at": "2026-12-31 09:29",
-    "scraped_at": "2026-12-31T13:30:58.992680"
-  },
-  {
-    "id": "32659106a9f235a66a52cd461fd6485b",
-    "categorie": "Beursnieuws",
-    "titel": "AEX licht lager op laatste handelsdag van 2026",
-    "link": "https://www.beurs.nl/Nieuws/890109/AEX-licht-lager-op-laatste-handelsdag-van-2026.aspx",
-    "intro": "De Amsterdamse beurs is donderdag licht lager geopend. Kort na de beursgong verloor de AEX 0,2 procent op 1.145,14 punten, terwijl de AMX met 0,3 procent daalde.",
-    "published_at": "2026-12-31 09:19",
-    "scraped_at": "2026-12-31T13:30:58.992680"
-  },
-  {
-    "id": "0144f076513ae887aa84d8b08b8b61b5",
-    "categorie": "Nieuws",
-    "titel": "De 25 best gelezen verhalen op IEX Impact in 2026",
-    "link": "https://www.ieximpact.nl/artikel/890012/De-25-best-gelezen-verhalen-op-IEX-Impact-in-2026.aspx",
-    "intro": "Impactbeleggen is volop in beweging. Steeds meer particuliere beleggers, pensioenfondsen en vermogensbeheerders zoeken naar manieren om financieel rendement te combineren met positieve verandering. Dat leverde in het eerste jaar van IEX Impact inspirerende inzichten en verrassende verhalen op. We zetten de 25 best gelezen verhalen nog even voor u op een rij.",
-    "published_at": "2026-12-31 08:45",
-    "scraped_at": "2026-12-31T13:30:58.992680"
-  },
-  {
-    "id": "c494b38d647cd4ca488afdaab75abc67",
-    "categorie": "Beursnieuws",
-    "titel": "Olieprijs fors hoger na vrees voor nieuwe aanval op Iran",
-    "link": "https://www.beurs.nl/Nieuws/890106/Olieprijs-fors-hoger-na-vrees-voor-nieuwe-aanval-op-Iran.aspx",
-    "intro": "De olieprijzen zijn donderdag fors gestegen, nadat The New York Times meldde dat de Amerikaanse president Donald Trump overweegt om opnieuw grootschalige militaire aanvallen op Iran uit te voeren.",
-    "published_at": "2026-12-31 08:36",
-    "scraped_at": "2026-12-31T13:30:58.992680"
+    "published_at": "2026-12-31 14:50",
+    "scraped_at": "2026-12-31T20:42:40.650144"
   }
 ]
