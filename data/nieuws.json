@@ -1,11 +1,47 @@
 [
   {
+    "id": "406682b9457ff529667be234fccd9ce5",
+    "categorie": "Beursnieuws",
+    "titel": "Olie- en gasexport onder druk na nieuwe aanval op Iran",
+    "link": "https://www.beurs.nl/Nieuws/890173/Olie-en-gasexport-onder-druk-na-nieuwe-aanval-op-Iran.aspx",
+    "intro": "Nadat QatarEnergy zaterdag alle havenactiviteiten heeft stilgelegd, gebeurt ditzelfde nu ook in havens in Irak en in de Verenigde Arabische Emiraten.",
+    "published_at": "2027-01-02 15:00",
+    "scraped_at": "2027-01-02T16:58:36.421136"
+  },
+  {
+    "id": "d9c9f5857a51ac4916d983e30553b68a",
+    "categorie": "Beursnieuws",
+    "titel": "Beursvideo: aandelen gaan in 2027 goed presteren",
+    "link": "https://www.beurs.nl/Nieuws/890171/Beursvideo-aandelen-gaan-in-2027-goed-presteren.aspx",
+    "intro": "2027 belooft een goed jaar voor aandelen te worden, waarbij obligaties voor een buffer kunnen zorgen als de volatiliteit hoog is. Dit zei beleggingsstrateeg Peter Vonk van Rabobank voor de camera van ABM Financial News.",
+    "published_at": "2027-01-02 14:04",
+    "scraped_at": "2027-01-02T16:58:36.421136"
+  },
+  {
+    "id": "484eab611cfce958dcc75d10a43106ec",
+    "categorie": "Beursnieuws",
+    "titel": "Beursblik: aandeel Adyen dé topper voor januari",
+    "link": "https://www.beurs.nl/Nieuws/890170/Beursblik-aandeel-Adyen-de-topper-voor-januari.aspx",
+    "intro": "Het optimisme van de beursexperts houdt aan in januari, hoewel iets minder dan in december. Dit bleek uit de maandenquête van analist Corné van Zeijl van Cardano.",
+    "published_at": "2027-01-02 13:47",
+    "scraped_at": "2027-01-02T16:58:36.421136"
+  },
+  {
+    "id": "d1be266e715532f8d66d57a462293028",
+    "categorie": "Beursnieuws",
+    "titel": "QatarEnergy schort havenactiviteiten op",
+    "link": "https://www.beurs.nl/Nieuws/890169/QatarEnergy-schort-havenactiviteiten-op.aspx",
+    "intro": "QatarEnergy heeft zaterdag alle havenactiviteiten stilgelegd, nadat de Verenigde Staten en Israël vannacht een nieuwe militaire operatie tegen Iran zijn gestart en Teheran reageerde met drone- en raketaanvallen. Dit bleek uit een persbericht van het staatsenergiebedrijf.",
+    "published_at": "2027-01-02 11:33",
+    "scraped_at": "2027-01-02T16:58:36.421136"
+  },
+  {
     "id": "54174f01f085b3bf2778ca5ef5897388",
     "categorie": "Beursnieuws",
     "titel": "VS en Israël vallen Iran weer aan",
     "link": "https://www.beurs.nl/Nieuws/890168/VS-en-Israel-vallen-Iran-weer-aan.aspx",
     "intro": "De Verenigde Staten en Israël hebben vannacht een nieuwe aanval uitgevoerd op Iran. De Amerikaanse president Donald Trump bevestigde dit op Truth Social.",
     "published_at": "2027-01-02 09:36",
-    "scraped_at": "2027-01-02T10:08:20.642455"
+    "scraped_at": "2027-01-02T16:58:36.421136"
   }
 ]
